@@ -1,5 +1,5 @@
 # Bad Apple - traduccion al espanol latinoamericano (ba_chp2)
-# Version del parche: 1.0 (2026-11-22)
+# Version del parche: 1.1 (2026-12-18)
 # Para: Bad Apple (Team Starlight) sobre Snoot Game Patch 14 (Ren'Py 8.3.7.25031702)
 #
 # Capa de traduccion independiente: no modifica ningun archivo del mod ni del juego.
@@ -87,7 +87,7 @@ translate es badAppleChapter2_23e0606b:
 # ba_chp2:39
 translate es badAppleChapter2_ecfcc497:
 
-    "Al agarrar las manijas de la puerta, cada instinto de mi cuerpo me dice que me dé la vuelta y huya lo más lejos que pueda."
+    "Al agarrar las manijas de la puerta, todos mis instintos me dicen que me dé la vuelta y huya lo más lejos que pueda."
 
 # ba_chp2:40
 translate es badAppleChapter2_7c812376:
@@ -112,7 +112,7 @@ translate es badAppleChapter2_d53404e4:
 # ba_chp2:50
 translate es badAppleChapter2_e0cd94ac:
 
-    "...Al abrir los ojos, me recibe el pasillo de la escuela, un lugar que llegué a conocer de memoria estos últimos meses de tanto arrastrarme por él cada día..."
+    "...Al abrir los ojos, tengo delante el pasillo de la escuela, un lugar que llegué a conocer de memoria estos últimos meses de tanto arrastrarme por él cada día..."
 
 # ba_chp2:51
 translate es badAppleChapter2_b490a7f1:
@@ -127,7 +127,7 @@ translate es badAppleChapter2_e7a82bb2:
 # ba_chp2:54
 translate es badAppleChapter2_11c46a7b:
 
-    "Por más que lo intento, no puedo abrir los ojos, y siento que mis piernas me llevan por los pasillos, como si mi cuerpo ya supiera adónde ir."
+    "Por más que lo intento, no puedo abrir los ojos, y siento que las piernas me llevan por los pasillos, como si mi cuerpo ya supiera adónde ir."
 
 # ba_chp2:55
 translate es badAppleChapter2_e1fa2155:
@@ -142,7 +142,7 @@ translate es badAppleChapter2_f441c84d:
 # ba_chp2:58
 translate es badAppleChapter2_34f21721:
 
-    "Una angustia horrible me encoge el corazón mientras mi mente procesa lo que tengo delante."
+    "Una angustia horrible me encoge el corazón mientras asimilo lo que tengo delante."
 
 # ba_chp2:59
 translate es badAppleChapter2_26b942e8:
@@ -202,7 +202,7 @@ translate es badAppleChapter2_2b1a0dee:
 # ba_chp2:107
 translate es badAppleChapter2_31f02e53:
 
-    "Pese a los intentos del vacío rojo por ahogarme, de algún modo vuelvo a la superficie."
+    "Pese a los intentos del vacío rojo por ahogarme, no sé cómo, vuelvo a la superficie."
 
 # ba_chp2:108
 translate es badAppleChapter2_23458c05:
@@ -222,7 +222,7 @@ translate es badAppleChapter2_d74fcc77:
 # ba_chp2:118
 translate es badAppleChapter2_610ede44:
 
-    "Está acribillada a balazos, y sus alas están deformes..."
+    "Está acribillada a balazos, y tiene las alas deformes..."
 
 # ba_chp2:122
 translate es badAppleChapter2_ac9cb1d4:
@@ -277,7 +277,7 @@ translate es badAppleChapter2_267ec57b:
 # ba_chp2:134
 translate es badAppleChapter2_b2d6a3eb:
 
-    "Intento avanzar por el pasillo ensangrentado, pisando con cuidado para no tropezar, no pisar a mis antiguos compañeros ni volver a caer en las partes más hondas de este lodazal de sangre."
+    "Intento avanzar con cuidado por el pasillo ensangrentado para no tropezar, no pisar a mis antiguos compañeros ni volver a caer en las partes más hondas de este lodazal de sangre."
 
 # ba_chp2:135
 translate es badAppleChapter2_49fdf313:
@@ -312,7 +312,7 @@ translate es badAppleChapter2_83b85ee5:
 # ba_chp2:141
 translate es badAppleChapter2_6e1980d9:
 
-    "Doblo a la izquierda para seguir el origen del grito."
+    "Doblo a la izquierda para ir hacia el origen del grito."
 
 # ba_chp2:142
 translate es badAppleChapter2_f5b805d8:
@@ -332,7 +332,7 @@ translate es badAppleChapter2_2e1c9db7:
 # ba_chp2:152
 translate es badAppleChapter2_a021a090:
 
-    "Mi mirada encuentra el charco de sangre que crece bajo la estegosaurio verde acurrucada contra los casilleros, con la cara manchada de lágrimas y el vientre teñido de carmesí."
+    "Me fijo en el charco de sangre que crece bajo la estegosaurio verde acurrucada contra los casilleros, con la cara manchada de lágrimas y el vientre teñido de carmesí."
 
 # ba_chp2:156
 translate es badAppleChapter2_073b8c70:
@@ -357,12 +357,12 @@ translate es badAppleChapter2_f24708a2:
 # ba_chp2:169
 translate es badAppleChapter2_d3dfb144:
 
-    "Intento soltar un grito, pero el dolor no me deja abrir más la garganta."
+    "Intento soltar un grito, pero el dolor me cierra la garganta."
 
 # ba_chp2:170
 translate es badAppleChapter2_210da02e:
 
-    "Solo puedo hiperventilar mientras un dolor blanco y abrasador me destroza el cuerpo."
+    "Solo puedo hiperventilar mientras un dolor cegador y abrasador me destroza el cuerpo."
 
 # ba_chp2:171
 translate es badAppleChapter2_57db30d9:
@@ -402,7 +402,7 @@ translate es badAppleChapter2_24020d56:
 # ba_chp2:189
 translate es badAppleChapter2_2df14516:
 
-    "Millones de emociones me cruzan la mente cuando mis ojos se encuentran con el rostro de mi agresora..."
+    "Millones de emociones me cruzan la mente cuando veo el rostro de mi agresora..."
 
 # ba_chp2:190
 translate es badAppleChapter2_54d6dfbe:
@@ -472,7 +472,7 @@ translate es badAppleChapter2_9af2b22d:
 # ba_chp2:236
 translate es badAppleChapter2_9e178971:
 
-    "Una parte de mí esperaba seguir rodeado de los cuerpos de todos mis compañeros muertos, pero en cambio estoy sentado en el sofá de la sala de Rosa, empapado en sudor."
+    "Casi esperaba seguir rodeado de los cuerpos de todos mis compañeros muertos, pero en cambio estoy sentado en el sofá de la sala de Rosa, empapado en sudor."
 
 # ba_chp2:237
 translate es badAppleChapter2_2ccad942:
@@ -552,7 +552,7 @@ translate es badAppleChapter2_7d29bd32:
 # ba_chp2:260
 translate es badAppleChapter2_bb52f650:
 
-    "Con esa fórmula, salgo de la sala y entro al pasillo de la casa de los Castillo."
+    "Con ese método, salgo de la sala y entro al pasillo de la casa de los Castillo."
 
 # ba_chp2:261
 translate es badAppleChapter2_7b5a6f88:
@@ -582,7 +582,7 @@ translate es badAppleChapter2_546774a0:
 # ba_chp2:266
 translate es badAppleChapter2_583f5568:
 
-    "De pronto caigo en la cuenta de que la foto de la mesa es un altar para alguien que los Castillo perdieron, al ver las palabras al pie del marco."
+    "Al ver las palabras al pie del marco, de pronto caigo en la cuenta de que la foto de la mesa es un altar para alguien que los Castillo perdieron."
 
 # ba_chp2:267
 translate es badAppleChapter2_bb4fa357:
@@ -602,7 +602,7 @@ translate es badAppleChapter2_17e4ec82:
 # ba_chp2:270
 translate es badAppleChapter2_6c4880a1:
 
-    "Quien fuera, debió de ser un hombre muy importante para Rosa y su familia."
+    "Fuera quien fuera, debió de ser un hombre muy importante para Rosa y su familia."
 
 # ba_chp2:271
 translate es badAppleChapter2_e91262e3:
@@ -732,7 +732,7 @@ translate es badAppleChapter2_16ef917f:
 # ba_chp2:331
 translate es badAppleChapter2_7f00ae41:
 
-    "Mi atención se dirige a Stella. Su respiración se calma y su cuerpo se relaja mientras levanta la vista hacia mí, con la cara y los ojos hinchados."
+    "Me fijo en Stella. Su respiración se calma y su cuerpo se relaja mientras levanta la vista hacia mí, con la cara y los ojos hinchados."
 
 # ba_chp2:332
 translate es badAppleChapter2_96959b6f:
@@ -777,7 +777,7 @@ translate es badAppleChapter2_caa6c2ca:
 # ba_chp2:341
 translate es badAppleChapter2_890b48a2:
 
-    "Recordar el cuidado con que Rosa habla de la salud mental de su amiga, o cómo evitaba nombrarlo directamente y lo llamaba solo 'ese día,’ me hace pensar que yo también debería empezar a hacer lo mismo."
+    "Me acuerdo del cuidado con que Rosa habla de la salud mental de su amiga, de cómo evitaba nombrar directamente lo que pasó y lo llamaba solo 'ese día,’ y me doy cuenta de que yo también debería empezar a hacer lo mismo."
 
 # ba_chp2:342
 translate es badAppleChapter2_8221de36:
@@ -857,12 +857,12 @@ translate es badAppleChapter2_bf3654cd:
 # ba_chp2:372
 translate es badAppleChapter2_542105ca:
 
-    A "¿Eh? A-ah, eh... todavía duele, pero me siento un poco mejor, eso seguro."
+    A "¿Eh? A-ah, eh... todavía duele, pero me siento un poco mejor, eso sí."
 
 # ba_chp2:373
 translate es badAppleChapter2_8390ff49:
 
-    "Intento calmar su preocupación con una verdad a medias, pero mi resumen no parece convencerlas: Rosa se pone a analizar mis palabras y Stella vuelve a su bebida."
+    "Intento calmar su preocupación con una verdad a medias, pero mi respuesta no parece convencerlas: Rosa se pone a analizar mis palabras y Stella vuelve a su bebida."
 
 # ba_chp2:375
 translate es badAppleChapter2_ed33d752:
@@ -942,7 +942,7 @@ translate es badAppleChapter2_2e5794c6:
 # ba_chp2:414
 translate es badAppleChapter2_6f28791b:
 
-    A "Ah, c-cierto. Se me había olvidado. ¿Día ocupado hoy, Rosa?"
+    A "Ah, c-cierto. Se me había olvidado. ¿Mucho que hacer hoy, Rosa?"
 
 # ba_chp2:417
 translate es badAppleChapter2_b5f372f5:
@@ -962,7 +962,7 @@ translate es badAppleChapter2_73c102b1:
 # ba_chp2:422
 translate es badAppleChapter2_235beace:
 
-    "No debe ser fácil tener tanta responsabilidad. No es que yo lo sepa, obviamente."
+    "No debe ser fácil tener tanta responsabilidad. Tampoco es que yo sepa de eso, obviamente."
 
 # ba_chp2:423
 translate es badAppleChapter2_58571d37:
@@ -997,7 +997,7 @@ translate es badAppleChapter2_d33a156a:
 # ba_chp2:432
 translate es badAppleChapter2_4bba1c1d:
 
-    "Mierda. Cómo me identifico."
+    "Mierda. Cómo la entiendo."
 
 # ba_chp2:433
 translate es badAppleChapter2_04ed3d21:
@@ -1257,7 +1257,7 @@ translate es badAppleChapter2_638aff6a:
 # ba_chp2:526
 translate es badAppleChapter2_0f6020d1:
 
-    "La mirada de desprecio de Rosa se esfuma enseguida y se vuelve de remordimiento, como si se diera cuenta de lo que le acaba de salir de la boca."
+    "La mirada de desprecio de Rosa se esfuma enseguida y da paso al remordimiento, como si se diera cuenta de lo que le acaba de salir de la boca."
 
 # ba_chp2:527
 translate es badAppleChapter2_57ecdfab:
@@ -1382,7 +1382,7 @@ translate es badAppleChapter2_40190f50:
 # ba_chp2:570
 translate es badAppleChapter2_65037721:
 
-    "¿Esto es lo que se siente tener amigos otra vez?"
+    "¿Así se siente volver a tener amigos?"
 
 # ba_chp2:571
 translate es badAppleChapter2_a8be8080:
@@ -1417,7 +1417,7 @@ translate es badAppleChapter2_e03ae8a9:
 # ba_chp2:577
 translate es badAppleChapter2_234f024c:
 
-    "Una parte de mí solo quiere ver esto como algo de una sola vez."
+    "Una parte de mí solo quiere ver esto como algo que no se va a repetir."
 
 # ba_chp2:578
 translate es badAppleChapter2_82828d70:
@@ -1427,7 +1427,7 @@ translate es badAppleChapter2_82828d70:
 # ba_chp2:579
 translate es badAppleChapter2_0555959d:
 
-    "Pero... Otra parte de mí no quiere soltar eso y cree que sus intenciones eran sinceras."
+    "Pero... Otra parte de mí no quiere renunciar a esto y cree que sus intenciones eran sinceras."
 
 # ba_chp2:580
 translate es badAppleChapter2_62c43d8c:
@@ -1442,7 +1442,7 @@ translate es badAppleChapter2_521cbab7:
 # ba_chp2:585
 translate es badAppleChapter2_cec106ae:
 
-    "Es una casa limpia de tres pisos y diseño moderno, con un Hadro Civic estacionado en la entrada, y nos recibe un jardín muy bien cuidado frente a la casa."
+    "Es una casa limpia de tres pisos y diseño moderno, con un Hadro Civic estacionado en la entrada y un jardín muy bien cuidado al frente."
 
 # ba_chp2:586
 translate es badAppleChapter2_977035d0:
@@ -1652,12 +1652,12 @@ translate es badAppleChapter2_a77f2c7a:
 # ba_chp2:688
 translate es badAppleChapter2_dedf4e70:
 
-    ghostNaser "Aww, ¿estoy siendo muy malo contigo?"
+    ghostNaser "Ay, ¿estoy siendo muy malo contigo?"
 
 # ba_chp2:690
 translate es badAppleChapter2_e56ec151:
 
-    ghostNaser "A lo mejor, si no fueras un amigo de mierda con todos los que te rodean, a lo mejor no serían tan 'vengativos'."
+    ghostNaser "Si no fueras un amigo de mierda con todos los que te rodean, a lo mejor no serían tan 'vengativos'."
 
 # ba_chp2:692
 translate es badAppleChapter2_6a53b712:
@@ -1787,12 +1787,12 @@ translate es badAppleChapter2_4fd06d85:
 # ba_chp2:755
 translate es badAppleChapter2_ec5027cc:
 
-    A "Es que... sé que están muertos, pero igual se siente real, y vienen a atormentarme recordándome cuánto la cagué y que todos murieron por mi culpa."
+    A "Es que... sé que están muertos, pero igual parece real, y vienen a atormentarme recordándome cuánto la cagué y que todos murieron por mi culpa."
 
 # ba_chp2:756
 translate es badAppleChapter2_47217c5e:
 
-    A "Por eso me puse así en la cocina. Anoche soñé que Fang acribillaba a toda la escuela, y digo a toda la escuela."
+    A "Por eso me puse así en la cocina. Anoche soñé que Fang acribillaba a toda la escuela, y cuando digo toda, es toda."
 
 # ba_chp2:757
 translate es badAppleChapter2_827ee616:
@@ -1892,7 +1892,7 @@ translate es badAppleChapter2_0092896b:
 # ba_chp2:791
 translate es badAppleChapter2_3cb47c3c:
 
-    "Rosa estira la mano izquierda por detrás de su asiento, toma mi mano izquierda y me la aprieta con fuerza."
+    "Rosa estira la mano izquierda por detrás de su asiento, me toma la mano izquierda y me la aprieta con fuerza."
 
 # ba_chp2:794
 translate es badAppleChapter2_ebf79bdf:
@@ -1977,7 +1977,7 @@ translate es badAppleChapter2_dfffc524:
 # ba_chp2:815
 translate es badAppleChapter2_7066e6b4:
 
-    Ro "Stella ve un poco de sí misma en ti, y le hace feliz ver que hay alguien con quien puede identificarse."
+    Ro "Stella se ve un poco reflejada en ti, y le hace feliz ver que hay alguien con quien puede identificarse."
 
 # ba_chp2:816
 translate es badAppleChapter2_56a718a0:
@@ -2037,7 +2037,7 @@ translate es badAppleChapter2_19f5b2f2:
 # ba_chp2:830
 translate es badAppleChapter2_9bcc32db:
 
-    "Todavía no sé muy bien qué pensar de nuestro reencuentro... pero una parte de mí quiere volver a verlas y saber que no voy a estar solo."
+    "Todavía no sé muy bien qué pensar de nuestro reencuentro... pero en parte quiero volver a verlas y saber que no voy a estar solo."
 
 # ba_chp2:831
 translate es badAppleChapter2_7b8085d6:
@@ -2242,7 +2242,7 @@ translate es badAppleChapter2_b3adcc40:
 # ba_chp2:925
 translate es badAppleChapter2_cd817a12:
 
-    "Puta de mierda. ¿Por qué ella y Stella salvarían a un humano inútil que no hizo más que traerles desgracia a todos los que lo rodeaban?"
+    "Puta de mierda. ¿Por qué ella y Stella iban a salvar a un humano inútil que no hizo más que traerles desgracia a todos los que lo rodeaban?"
 
 # ba_chp2:926
 translate es badAppleChapter2_56af2153:
@@ -2322,7 +2322,7 @@ translate es badAppleChapter2_75cdf2ee:
 # ba_chp2:963
 translate es badAppleChapter2_86b61a76:
 
-    "Y entonces, como si me hubieran sacado el aire de un golpe, suelto el bate; me quedo agotada, aunque sigo hirviendo de un odio frío."
+    "Y entonces, como si me hubieran sacado el aire de un golpe, suelto el bate; me quedo agotada, aunque sigo consumida por un odio frío."
 
 # ba_chp2:964
 translate es badAppleChapter2_737b0ff3:
@@ -2417,7 +2417,7 @@ translate es badAppleChapter2_fc3361a0:
 # ba_chp2:984
 translate es badAppleChapter2_2d537cee:
 
-    "Aunque fallé en mi trabajo, no puedo evitar que se me levanten las comisuras de la boca con algo de satisfacción."
+    "Aunque fallé en mi trabajo, se me levantan las comisuras de la boca con algo de satisfacción."
 
 # ba_chp2:985
 translate es badAppleChapter2_e30364d2:
@@ -2542,7 +2542,7 @@ translate es badAppleChapter2_96a05699:
 # ba_chp2:1040
 translate es badAppleChapter2_75593730:
 
-    "Ya tuve suficientes monos por hoy."
+    "Ya lidié con suficientes monos por hoy."
 
 # ba_chp2:1041
 translate es badAppleChapter2_3381f969:
@@ -2712,7 +2712,7 @@ translate es badAppleChapter2_78bf11f3:
 # ba_chp2:1098
 translate es badAppleChapter2_062fd6db:
 
-    Moe "Con suerte, ahora que le diste su lección a ese mocoso, ya no le va a dar más problemas."
+    Moe "Con suerte, ahora que le diste una lección a ese mocoso, ya no le va a dar más problemas."
 
 # ba_chp2:1099
 translate es badAppleChapter2_936c30e8:
@@ -2737,7 +2737,7 @@ translate es badAppleChapter2_8054f95c:
 # ba_chp2:1105
 translate es badAppleChapter2_d99f503c:
 
-    "Puto cobarde. Claro, no tiene los huevos para ver lo que hay que hacer."
+    "Puto cobarde. Claro, no tiene los huevos para aceptar lo que hay que hacer."
 
 # ba_chp2:1106
 translate es badAppleChapter2_92191cd9:
@@ -2817,7 +2817,7 @@ translate es badAppleChapter2_38285cf0:
 # ba_chp2:1129
 translate es badAppleChapter2_c4517951:
 
-    "Me levanto y camino hacia la salida, pero antes de abrir la puerta, le hablo."
+    "Me levanto y camino hacia la salida, pero antes de abrir la puerta, me dirijo a él."
 
 # ba_chp2:1131
 translate es badAppleChapter2_3506aa5f:
@@ -2827,7 +2827,7 @@ translate es badAppleChapter2_3506aa5f:
 # ba_chp2:1133
 translate es badAppleChapter2_e3309d42:
 
-    "Mi respuesta le arranca otro suspiro; se desinfla todavía más en su escritorio y agarra su propio vaso."
+    "Mi respuesta le arranca otro suspiro; se desinfla todavía más tras el escritorio y agarra su propio vaso."
 
 # ba_chp2:1134
 translate es badAppleChapter2_fd1f65c1:
@@ -2947,4 +2947,4 @@ translate es badAppleChapter2_78908b2a:
 # ba_chp2:1179
 translate es badAppleChapter2_137658c8:
 
-    "Lo juro: lo voy a volver a encontrar, y la próxima vez le voy a reventar los sesos, seguro..."
+    "Lo juro: lo voy a volver a encontrar, y la próxima vez sí le voy a reventar los sesos..."

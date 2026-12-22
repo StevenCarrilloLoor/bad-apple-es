@@ -1,5 +1,5 @@
 # Bad Apple - traduccion al espanol latinoamericano (ba_chp5)
-# Version del parche: 1.0 (2026-11-22)
+# Version del parche: 1.1 (2026-12-18)
 # Para: Bad Apple (Team Starlight) sobre Snoot Game Patch 14 (Ren'Py 8.3.7.25031702)
 #
 # Capa de traduccion independiente: no modifica ningun archivo del mod ni del juego.
@@ -12,7 +12,7 @@
 # ba_chp5:16
 translate es badAppleChapter5_90afea44:
 
-    "Lo que era un viaje de 15 minutos empieza a sentirse como una eternidad."
+    "Lo que era un viaje de 15 minutos empieza a parecer una eternidad."
 
 # ba_chp5:18
 translate es badAppleChapter5_632a8f80:
@@ -32,7 +32,7 @@ translate es badAppleChapter5_b0642672:
 # ba_chp5:26
 translate es badAppleChapter5_8683ca60:
 
-    "Sigo con el cuello amoratado y adolorido después de que Trish me estrangulara; de algún modo dio con nosotros en el centro comercial para vengar la muerte de Fang. Tengo la mente hecha pedazos mientras intento entender lo que acaba de pasar y busco respuestas a cada vez más preguntas."
+    "Sigo con el cuello amoratado y adolorido después de que Trish me estrangulara; de algún modo dio con nosotros en el centro comercial para vengar la muerte de Fang. Tengo la mente hecha pedazos mientras intento entender lo que acaba de pasar y busco respuesta a las preguntas que se me acumulan."
 
 # ba_chp5:28
 translate es badAppleChapter5_327ed500:
@@ -52,7 +52,7 @@ translate es badAppleChapter5_9fb67355:
 # ba_chp5:34
 translate es badAppleChapter5_1deec09c:
 
-    "Por no hablar de los insultos extrañamente específicos que le soltaba a Stella, que acabaron con Stella dándole a Trish un puñetazo en plena cara como respuesta."
+    "Por no hablar de los insultos extrañamente específicos que le soltaba a Stella, hasta que Stella le dio a Trish un puñetazo en plena cara como respuesta."
 
 # ba_chp5:36
 translate es badAppleChapter5_e3b5488b:
@@ -87,12 +87,12 @@ translate es badAppleChapter5_0f169e75:
 # ba_chp5:70
 translate es badAppleChapter5_f574db8e:
 
-    "Miro de reojo a Rosa, que aprieta el volante con fuerza sin despegar los ojos del camino. La expresión que tiene en la cara es la misma mirada de preocupación que le vi por primera vez hace meses."
+    "Miro de reojo a Rosa, que aprieta el volante con fuerza sin despegar los ojos del camino. Tiene en la cara la misma expresión de preocupación que le vi por primera vez hace meses."
 
 # ba_chp5:74
 translate es badAppleChapter5_24fc06aa:
 
-    "Sin embargo, detrás de esa preocupación, no puedo evitar notar la frustración y el enojo que empiezan a asomarse en su cara."
+    "Sin embargo, detrás de esa preocupación, noto la frustración y el enojo que empiezan a asomarse en su cara."
 
 # ba_chp5:76
 translate es badAppleChapter5_cf71d1f5:
@@ -122,7 +122,7 @@ translate es badAppleChapter5_be22b106:
 # ba_chp5:83
 translate es badAppleChapter5_984fd593:
 
-    "Pero ahora mismo solo veo terror puro en el cuerpo de Stella mientras se aferra a mí con fuerza."
+    "Pero ahora mismo solo noto terror puro en el cuerpo de Stella mientras se aferra a mí con fuerza."
 
 # ba_chp5:85
 translate es badAppleChapter5_98573dd7:
@@ -132,7 +132,7 @@ translate es badAppleChapter5_98573dd7:
 # ba_chp5:88
 translate es badAppleChapter5_0271d8a7:
 
-    Ro "Oye, ¿se sienten bien para hablar de lo que pasó?"
+    Ro "Oye, ¿se sienten con ánimo de hablar de lo que pasó?"
 
 # ba_chp5:91
 translate es badAppleChapter5_3802b9d1:
@@ -222,7 +222,7 @@ translate es badAppleChapter5_fe5c7d6b:
 # ba_chp5:150
 translate es badAppleChapter5_45b133b7:
 
-    "Aunque todavía intento procesar lo que nos pasó, no puedo decir que no me lo esperara. Sabía que esto iba a pasar tarde o temprano. Si no era Trish, alguien como Reed o incluso los padres de Fang me habrían querido muerto."
+    "Aunque todavía intento procesar lo que nos pasó, la verdad es que me lo esperaba. Sabía que esto iba a pasar tarde o temprano. Si no era Trish, alguien como Reed o incluso los padres de Fang me habrían querido muerto."
 
 # ba_chp5:152
 translate es badAppleChapter5_dc1264bc:
@@ -277,12 +277,12 @@ translate es badAppleChapter5_a0ec982f:
 # ba_chp5:186
 translate es badAppleChapter5_ba2c5627:
 
-    "Stella me mira débilmente y asiente, con las mejillas todavía manchadas por las lágrimas de antes."
+    "Stella me mira sin fuerzas y asiente, con las mejillas todavía manchadas por las lágrimas de antes."
 
 # ba_chp5:188
 translate es badAppleChapter5_cbb1a195:
 
-    "Técnicamente, el que necesita ayuda para bajar soy yo, pero ignoro el dolor ardiente y retorcido de mi pierna y me estiro por encima de Stella para abrirle la puerta."
+    "Técnicamente, el que necesita ayuda para bajar soy yo, pero ignoro el ardor que me retuerce la pierna y me estiro por encima de Stella para abrirle la puerta."
 
 # ba_chp5:190
 translate es badAppleChapter5_c80eee09:
@@ -292,7 +292,7 @@ translate es badAppleChapter5_c80eee09:
 # ba_chp5:192
 translate es badAppleChapter5_8bc3c6d8:
 
-    St "T-toma, déjame ayudarte a ti también…."
+    St "V-ven, déjame ayudarte a ti también…."
 
 # ba_chp5:194
 translate es badAppleChapter5_969ad05a:
@@ -302,12 +302,12 @@ translate es badAppleChapter5_969ad05a:
 # ba_chp5:203
 translate es badAppleChapter5_2550e36f:
 
-    "Me agarro enseguida e intento salir de la camioneta de Rosa sin mover la pierna como no debo, como si jugara la versión más dolorosa de Operando que exista."
+    "Me agarro enseguida e intento salir de la camioneta de Rosa sin mover mal la pierna, como si jugara la versión más dolorosa de Operando que exista."
 
 # ba_chp5:205
 translate es badAppleChapter5_204b5014:
 
-    Ro "Aquí, yo me encargo de An-on."
+    Ro "Deja, yo me encargo de An-on."
 
 # ba_chp5:207
 translate es badAppleChapter5_b32bc877:
@@ -332,7 +332,7 @@ translate es badAppleChapter5_033e368e:
 # ba_chp5:215
 translate es badAppleChapter5_664c7f28:
 
-    "Mientras mi amiga aquilops me ayuda a caminar hasta la entrada, con la pierna palpitando de dolor y el corazón desbocado como el de un conejo, apenas encuentro fuerzas para seguir de pie, ni hablar de caminar. Rosa es casi lo único que evita que me derrumbe ahora mismo."
+    "Mientras mi amiga aquilops me ayuda a caminar hasta la entrada, con la pierna palpitando de dolor y el corazón desbocado como el de un conejo, apenas encuentro fuerzas para seguir de pie, y mucho menos para caminar. Rosa es casi lo único que evita que me derrumbe ahora mismo."
 
 # ba_chp5:217
 translate es badAppleChapter5_9c300c1c:
@@ -382,7 +382,7 @@ translate es badAppleChapter5_5b340bcd:
 # ba_chp5:257
 translate es badAppleChapter5_7c89aa7f:
 
-    "Casi vuelvo a tropezar, tomado por sorpresa por el repentino escándalo de ladridos que retumba por los pasillos."
+    "Casi vuelvo a tropezar: me toma por sorpresa el repentino escándalo de ladridos que retumba por los pasillos."
 
 # ba_chp5:259
 translate es badAppleChapter5_94ddac2e:
@@ -472,7 +472,7 @@ translate es badAppleChapter5_2b7e053e:
 # ba_chp5:339
 translate es badAppleChapter5_5bee68b2:
 
-    "Por la misma puerta que el perro aparece un estegosaurio de mediana edad, con lentes y el pelo verde corto, camisa café de rombos y pantalón de vestir. Se fija en el desconocido que acaba de entrar en su casa mientras las placas de su espalda se crispan con curiosidad."
+    "Por la misma puerta que el perro aparece un estegosaurio de mediana edad, con lentes y el pelo verde corto, camisa café de rombos y pantalón de vestir. Se fija en el desconocido que acaba de entrar en su casa mientras las placas de la espalda se le mueven con curiosidad."
 
 # ba_chp5:343
 translate es badAppleChapter5_c154d3fd:
@@ -582,7 +582,7 @@ translate es badAppleChapter5_5522ed97:
 # ba_chp5:527
 translate es badAppleChapter5_ed0a0ed0:
 
-    "Antes de que cualquiera de nosotros pueda decir algo más, la presa se rompe otra vez: Stella empieza a sollozar y hunde la cabeza en el abrazo de su madre."
+    "Antes de que cualquiera de nosotros pueda decir algo más, el dique se rompe otra vez: Stella empieza a sollozar y hunde la cabeza en el abrazo de su madre."
 
 # ba_chp5:534
 translate es badAppleChapter5_e12ceb68:
@@ -687,7 +687,7 @@ translate es badAppleChapter5_9de1fdef:
 # ba_chp5:613
 translate es badAppleChapter5_33a83b4d:
 
-    "Mi cerebro se congela un momento al oír las palabras del patriarca de la familia Baudelaire. ¿Por qué no me está gritando ni me está echando de su casa?"
+    "Me quedo en blanco un momento al oír las palabras del patriarca de la familia Baudelaire. ¿Por qué no me está gritando ni me está echando de su casa?"
 
 # ba_chp5:618
 translate es badAppleChapter5_b7fc85ca:
@@ -712,7 +712,7 @@ translate es badAppleChapter5_7db01386:
 # ba_chp5:628
 translate es badAppleChapter5_c4d4cbef:
 
-    StDad "No es ningún problema, muchacho. Tú también pasaste por mucho hoy. Por favor, siéntense los dos."
+    StDad "No es ningún problema, muchacho. Tú también has tenido un día muy duro. Por favor, siéntense los dos."
 
 # ba_chp5:639
 translate es badAppleChapter5_b061f2e4:
@@ -872,7 +872,7 @@ translate es badAppleChapter5_f84560ae:
 # ba_chp5:759
 translate es badAppleChapter5_1deddd35:
 
-    "La cara de su madre se llena de sorpresa y cierra la boca, como si casi hubiera revelado algo que debía quedar en privado."
+    "A su madre se le llena la cara de sorpresa y cierra la boca, como si casi hubiera revelado algo que debía quedar en privado."
 
 # ba_chp5:769
 translate es badAppleChapter5_274b0f3b:
@@ -892,7 +892,7 @@ translate es badAppleChapter5_0e6a5d4a:
 # ba_chp5:775
 translate es badAppleChapter5_4d97822c:
 
-    "Le aparece un rastro de culpa en la cara cuando está a punto de explicar más sobre el estado emocional de Stella."
+    "Se le nota algo de culpa en la cara cuando está a punto de explicar más sobre el estado emocional de Stella."
 
 # ba_chp5:777
 translate es badAppleChapter5_063f5bf6:
@@ -907,7 +907,7 @@ translate es badAppleChapter5_d27e42ea:
 # ba_chp5:785
 translate es badAppleChapter5_5da63900:
 
-    "Me giro a la derecha y veo a Rosa, sombría, mirando al suelo; sus ojos recorren la alfombra mullida mientras crece su tormenta interior."
+    "Me giro a la derecha y veo a Rosa, sombría, mirando al suelo. Recorre con la vista la alfombra mullida, cada vez más atormentada por dentro."
 
 # ba_chp5:787
 translate es badAppleChapter5_fc0a20a4:
@@ -947,12 +947,12 @@ translate es badAppleChapter5_45f9d413:
 # ba_chp5:805
 translate es badAppleChapter5_ea666d55:
 
-    "Por un lado, me siento incómodo al saber que sus padres básicamente le pidieron a Rosa que nos siguiera a escondidas a Stella y a mí. ¿También nos siguió en la tienda de boba?"
+    "Por un lado, me siento incómodo al saber que sus padres prácticamente le pidieron a Rosa que nos siguiera a escondidas a Stella y a mí. ¿También nos siguió en la tienda de boba?"
 
 # ba_chp5:807
 translate es badAppleChapter5_07a93110:
 
-    "Pero, por otro lado, una parte de mí agradece que Rosa estuviera ahí para ayudar. Si hubiera tardado un segundo más… Las cosas podrían haber sido peores para Stella. Pero aun así."
+    "Pero, por otro lado, en parte agradezco que Rosa estuviera ahí para ayudar. Si hubiera tardado un segundo más… Las cosas podrían haber sido peores para Stella. Pero aun así."
 
 # ba_chp5:809
 translate es badAppleChapter5_b32f7806:
@@ -1052,7 +1052,7 @@ translate es badAppleChapter5_b94b3bfc:
 # ba_chp5:902
 translate es badAppleChapter5_aac159ee:
 
-    St "¿D-de verdad querías pasar tiempo conmigo? ¿O no era más que un trabajo para ti? ¡¿Una niña triste y solitaria a la que cuidar para mis padres?!"
+    St "¿D-de verdad querías pasar tiempo conmigo? ¿O no era más que un trabajo para ti? ¡¿Una niña triste y solitaria a la que cuidabas por encargo de mis padres?!"
 
 # ba_chp5:906
 translate es badAppleChapter5_0fde6a3f:
@@ -1112,7 +1112,7 @@ translate es badAppleChapter5_53f016e0:
 # ba_chp5:955
 translate es badAppleChapter5_94068217:
 
-    "Yo… no sé bien qué sentir con todo esto. Entiendo la frustración de Stella porque sus padres sean ‘sobreprotectores’. Pero, al mismo tiempo, tienen razón en ser 'sobreprotectores'."
+    "Yo… no sé bien qué sentir con todo esto. Entiendo que a Stella le frustre que sus padres sean ‘sobreprotectores’. Pero, al mismo tiempo, tienen razón en ser 'sobreprotectores'."
 
 # ba_chp5:957
 translate es badAppleChapter5_2518c006:
@@ -1162,7 +1162,7 @@ translate es badAppleChapter5_0d829dae:
 # ba_chp5:990
 translate es badAppleChapter5_6043a25e:
 
-    Ro "Vamos An-on, te llevo a tu casa, pero antes necesito hablar contigo un momento afuera…"
+    Ro "Vamos, An-on, te llevo a tu casa, pero antes necesito hablar contigo un momento afuera…"
 
 # ba_chp5:994
 translate es badAppleChapter5_b3ea8ca4:
@@ -1212,7 +1212,7 @@ translate es badAppleChapter5_c68b9ceb:
 # ba_chp5:1059
 translate es badAppleChapter5_7ebca4d1:
 
-    "Pregunto, con los nervios bien notorios en la voz, mientras me doy vuelta y veo que Rosa sigue de espaldas a mí."
+    "Pregunto, con la voz claramente nerviosa, mientras me doy vuelta y veo que Rosa sigue de espaldas a mí."
 
 # ba_chp5:1063
 translate es badAppleChapter5_ea20f750:
@@ -1237,7 +1237,7 @@ translate es badAppleChapter5_cce4ca2b:
 # ba_chp5:1085
 translate es badAppleChapter5_1ffaa0b5:
 
-    Ro "¿EN SU ESTADO? ¡¿ERES TAN JODIDAMENTE ESTÚPIDO?!" with hpunch
+    Ro "¿EN SU ESTADO? ¡¿TAN ESTÚPIDO ERES, CARAJO?!" with hpunch
 
 # ba_chp5:1090
 translate es badAppleChapter5_d3b4d1a2:
@@ -1257,7 +1257,7 @@ translate es badAppleChapter5_283c1544:
 # ba_chp5:1101
 translate es badAppleChapter5_71453504:
 
-    "Doy un paso atrás para tomar aire e intento apoyarme en los muros de piedra de la casa de los Baudelaire."
+    "Doy un paso atrás para darme un poco de espacio e intento apoyarme en los muros de piedra de la casa de los Baudelaire."
 
 # ba_chp5:1103
 translate es badAppleChapter5_23443561:
@@ -1307,7 +1307,7 @@ translate es badAppleChapter5_b3fd780f:
 # ba_chp5:1125
 translate es badAppleChapter5_15065667:
 
-    "Cada vez me cuesta más decir lo que quiero; se me aprieta el pecho y me pesan los ojos. Levanto la vista hacia Rosa, y su enojo se va convirtiendo en algo de sorpresa."
+    "Cada vez me cuesta más decir lo que quiero; se me aprieta el pecho y se me nublan los ojos. Levanto la vista hacia Rosa, y su enojo se va convirtiendo en algo de sorpresa."
 
 # ba_chp5:1129
 translate es badAppleChapter5_b7955326:
@@ -1322,12 +1322,12 @@ translate es badAppleChapter5_4a3ba843:
 # ba_chp5:1133
 translate es badAppleChapter5_daab0cf8:
 
-    A "{cps=*.33}…Estoy jodidamente aterrado, Rosa…{/cps}"
+    A "{cps=*.33}…Estoy aterrado, Rosa, carajo…{/cps}"
 
 # ba_chp5:1135
 translate es badAppleChapter5_be5abcd7:
 
-    "Las palabras salen de mis labios mientras empiezan a caerme lágrimas, una sensación que se me ha vuelto familiar desde que me reencontré con Rosa y Stella."
+    "Las palabras se me escapan mientras empiezan a caerme lágrimas, una sensación que se me ha vuelto familiar desde que me reencontré con Rosa y Stella."
 
 # ba_chp5:1137
 translate es badAppleChapter5_b96f2c4d:
@@ -1362,7 +1362,7 @@ translate es badAppleChapter5_b70a6c87:
 # ba_chp5:1156
 translate es badAppleChapter5_32ac83e7:
 
-    "Rosa me mira, dividida, sin saber si enojarse o compadecerse de mí. Una parte de mí entendería que eligiera lo primero, pero no quiero por nada del mundo arruinar una de las pocas cosas buenas que me quedan."
+    "Rosa me mira, dividida, sin saber si enojarse o compadecerse de mí. En parte entendería que eligiera lo primero, pero no quiero por nada del mundo arruinar una de las pocas cosas buenas que me quedan."
 
 # ba_chp5:1160
 translate es badAppleChapter5_ca6e4f49:
@@ -1392,7 +1392,7 @@ translate es badAppleChapter5_02583db0:
 # ba_chp5:1195
 translate es badAppleChapter5_c47b753f:
 
-    "Está parada a unos buenos tres metros de mí, en la entrada de la casa del vecino. Pero, a diferencia de su habitual presencia llena de rabia u odio, se ve…"
+    "Está parada a unos buenos tres metros de mí, en la entrada de la casa del vecino. Pero, en vez de la rabia o el odio de siempre, se ve…"
 
 # ba_chp5:1199
 translate es badAppleChapter5_31898d5e:
@@ -1417,32 +1417,32 @@ translate es badAppleChapter5_5b39be73:
 # ba_chp5:1219
 translate es badAppleChapter5_58584e9b:
 
-    "(TÚ) mié  1:43 PM:{fast}{i} hola stella, como lo estas llevando?"
+    "(TÚ) mié  1:43 p. m.:{fast}{i} hola stella, como lo estas llevando?"
 
 # ba_chp5:1221
 translate es badAppleChapter5_de73a337:
 
-    "(TÚ) jue  7:36 PM:{fast}{b} (IMAGEN ADJUNTA){/b}{i} vi este meme despues de ver una de las series q me recomendaste, pense q te gustaria"
+    "(TÚ) jue  7:36 p. m.:{fast}{b} (IMAGEN ADJUNTA){/b}{i} vi este meme despues de ver una de las series q me recomendaste, pense q te gustaria"
 
 # ba_chp5:1223
 translate es badAppleChapter5_f4018789:
 
-    "(TÚ) vie  4:38 PM:{fast}{i} oye, segura q todo esta bien? me estoy preocupando x ti"
+    "(TÚ) vie  4:38 p. m.:{fast}{i} oye, segura q todo esta bien? me estoy preocupando x ti"
 
 # ba_chp5:1225
 translate es badAppleChapter5_35a532f8:
 
-    "(TÚ) vie  9:51 PM:{fast}{i} stella estas ahi?"
+    "(TÚ) vie  9:51 p. m.:{fast}{i} stella estas ahi?"
 
 # ba_chp5:1227
 translate es badAppleChapter5_a211108e:
 
-    "(TÚ) sáb 11:04 AM:{fast}{i} por favor contesta"
+    "(TÚ) sáb 11:04 a. m.:{fast}{i} por favor contesta"
 
 # ba_chp5:1231
 translate es badAppleChapter5_0f6b042f:
 
-    "Les preguntaría a sus padres si al menos tuviera su número; parecen buena gente. También probaría con Rosa si no fuera porque seguramente me odia ahora mismo, así que básicamente me queda una sola opción."
+    "Les preguntaría a sus padres si al menos tuviera su número; parecen buena gente. También probaría con Rosa si no fuera porque seguramente me odia ahora mismo, así que prácticamente me queda una sola opción."
 
 # ba_chp5:1235
 translate es badAppleChapter5_2cdbb49e:
@@ -1467,7 +1467,7 @@ translate es badAppleChapter5_b4754320:
 # ba_chp5:1247
 translate es badAppleChapter5_e4c03ba2:
 
-    "Pregunto mientras busco la billetera, y mi mano toca en el bolsillo el cuero roto y remendado con pegamento."
+    "Pregunto mientras busco la billetera y palpo en el bolsillo el cuero roto y remendado con pegamento."
 
 # ba_chp5:1249
 translate es badAppleChapter5_f4272de4:
@@ -1492,7 +1492,7 @@ translate es badAppleChapter5_b6b34528:
 # ba_chp5:1263
 translate es badAppleChapter5_138f217f:
 
-    "Segundos después de cerrar la puerta del sedán, un borrón amarillo sale disparado del vecindario, seguramente rompiendo varias leyes de tránsito en el camino."
+    "Segundos después de cerrar la puerta del sedán, un borrón amarillo sale disparado del vecindario, seguramente saltándose varias leyes de tránsito en el camino."
 
 # ba_chp5:1271
 translate es badAppleChapter5_c7139cb2:
@@ -1522,12 +1522,12 @@ translate es badAppleChapter5_8b17fe40:
 # ba_chp5:1293
 translate es badAppleChapter5_eed92422:
 
-    "Sé adónde va esto."
+    "Ya sé por dónde va esto."
 
 # ba_chp5:1301
 translate es badAppleChapter5_ad449d31:
 
-    "Dejo al fantasma con sus pensamientos y camino hacia la puerta; esa estructura de madera me intimida mucho más de lo que debería. Bueno, aquí vamos…"
+    "Dejo al fantasma con sus pensamientos y camino hacia la puerta; esa estructura de madera me intimida mucho más de lo que debería. Bueno, allá voy…"
 
 # ba_chp5:1311
 translate es badAppleChapter5_cb1efa2e:
@@ -1577,7 +1577,7 @@ translate es badAppleChapter5_d307c4b9:
 # ba_chp5:1352
 translate es badAppleChapter5_fd5d385c:
 
-    "Su madre suelta un suspiro de derrota; supongo que sus intentos de hablar con Stella han ido igual de bien que los míos."
+    "Su madre suelta un suspiro de derrota; supongo que sus intentos de hablar con Stella han salido igual de bien que los míos."
 
 # ba_chp5:1356
 translate es badAppleChapter5_b7473f07:
@@ -1632,7 +1632,7 @@ translate es badAppleChapter5_39157ed7:
 # ba_chp5:1380
 translate es badAppleChapter5_edf0ec05:
 
-    StMom "Por eso quería preguntarte, ¿podrías hablar con ella? Pareces ser el único con quien no está enojada."
+    StMom "Por eso quería preguntarte, ¿podrías hablar con ella? Parece que eres el único con quien no está enojada."
 
 # ba_chp5:1382
 translate es badAppleChapter5_76fba8de:
@@ -1702,7 +1702,7 @@ translate es badAppleChapter5_42ea61e7:
 # ba_chp5:1416
 translate es badAppleChapter5_ae464923:
 
-    "La señora estego le dice algo en francés a la perrita peluda. Antes de que pueda reaccionar, Ghibli sube corriendo la escalera, toda entusiasmada, y se sienta arriba, jadeando hacia mí."
+    "La señora estego le dice algo en francés a la perrita peluda. Antes de que pueda reaccionar, Ghibli sube corriendo la escalera, toda entusiasmada, y se sienta arriba, jadeando y mirándome."
 
 # ba_chp5:1418
 translate es badAppleChapter5_035d461f:
@@ -1742,7 +1742,7 @@ translate es badAppleChapter5_64065e0f:
 # ba_chp5:1457
 translate es badAppleChapter5_2fb57662:
 
-    "Mientras cojeo hasta su puerta, el corazón se me hunde con cada paso. ¿Por qué me cuesta tanto? Me estuve preparando para esto durante todo el viaje."
+    "Mientras cojeo hasta su puerta, se me encoge el corazón con cada paso. ¿Por qué me cuesta tanto? Me estuve preparando para esto durante todo el viaje."
 
 # ba_chp5:1459
 translate es badAppleChapter5_292b8ddb:
@@ -1767,7 +1767,7 @@ translate es badAppleChapter5_5ca21fd6:
 # ba_chp5:1473
 translate es badAppleChapter5_3b899b2c:
 
-    "Esa sensación de hundimiento en el pecho vuelve multiplicada por diez. Sabía que venir era un error."
+    "Ese vacío en el pecho vuelve multiplicado por diez. Sabía que venir era un error."
 
 # ba_chp5:1475
 translate es badAppleChapter5_550e9c20:
@@ -1787,7 +1787,7 @@ translate es badAppleChapter5_1d408296:
 # ba_chp5:1487
 translate es badAppleChapter5_e9f2d245:
 
-    "La puerta se abre de golpe y aparece una chica estegosaurio sorprendida, con solo una camiseta rosa enorme y unos shorts negros de pijama. Su pelo verde y abundante le cae suelto hasta los hombros, sin los moños de siempre. Bajo los ojos tiene unas ojeras oscuras, como un par de sombras."
+    "La puerta se abre de golpe y aparece una chica estegosaurio sorprendida, con solo una camiseta rosa enorme y unos shorts negros de pijama. Su pelo verde y abundante le cae suelto hasta los hombros, sin los moños de siempre. Tiene unas ojeras oscuras, como un par de sombras."
 
 # ba_chp5:1501
 translate es badAppleChapter5_bd825fb2:
@@ -1802,7 +1802,7 @@ translate es badAppleChapter5_0ce9a8a5:
 # ba_chp5:1509
 translate es badAppleChapter5_d452d212:
 
-    "Su voz apagada parece tener un tono de alivio, igual que lo que yo siento."
+    "Su voz apagada parece tener un tono de alivio, el mismo que siento yo."
 
 # ba_chp5:1511
 translate es badAppleChapter5_becca031:
@@ -1812,12 +1812,12 @@ translate es badAppleChapter5_becca031:
 # ba_chp5:1513
 translate es badAppleChapter5_eb1b0de4:
 
-    "Le devuelvo el abrazo mientras su pecho se aprieta contra el mío; su cuerpo tiembla pegado al mío y me cuesta mantener el equilibrio."
+    "Le devuelvo el abrazo mientras se aprieta contra mi pecho; su cuerpo tiembla pegado al mío y me cuesta mantener el equilibrio."
 
 # ba_chp5:1515
 translate es badAppleChapter5_df1308e8:
 
-    "Aun así, su abrazo cálido y suave me calma la mente, como si todas las preocupaciones por ella que me atormentaron estos últimos días por fin se las llevaran unas olas suaves en la playa."
+    "Aun así, su abrazo cálido y suave me calma la mente, como si unas olas suaves en la playa por fin se llevaran todas las preocupaciones por ella que me atormentaron estos últimos días."
 
 # ba_chp5:1524
 translate es badAppleChapter5_e2f3f210:
@@ -1867,7 +1867,7 @@ translate es badAppleChapter5_f33062a2:
 # ba_chp5:1547
 translate es badAppleChapter5_bb43aa76:
 
-    "Siento que el corazón se me detiene un segundo y todo mi cuerpo se congela. Una chica me está pidiendo que entre en su cuarto."
+    "Siento que el corazón se me detiene un segundo y se me congela todo el cuerpo. Una chica me está pidiendo que entre en su cuarto."
 
 # ba_chp5:1549
 translate es badAppleChapter5_41487181:
@@ -1902,12 +1902,12 @@ translate es badAppleChapter5_50dc4165:
 # ba_chp5:1567
 translate es badAppleChapter5_1061405d:
 
-    "Por un lado, no puedo decir que me sorprenda, pero por otro, estoy realmente impresionado."
+    "Por un lado, no me sorprende, pero por otro, estoy realmente impresionado."
 
 # ba_chp5:1585
 translate es badAppleChapter5_12dc2f4c:
 
-    "Stella y Ghibli van hacia la derecha del centro del cuarto, donde hay una cama enorme, tamaño queen, con mantas rosas."
+    "Stella y Ghibli van hacia el centro del cuarto, un poco a la derecha, donde hay una cama enorme, tamaño queen, con mantas rosas."
 
 # ba_chp5:1595
 translate es badAppleChapter5_10ba8876:
@@ -1917,7 +1917,7 @@ translate es badAppleChapter5_10ba8876:
 # ba_chp5:1599
 translate es badAppleChapter5_2cec7c60:
 
-    "Su cuarto está sorprendentemente ordenado para alguien que parece tan deprimida. Desde luego, lo hace mejor que yo. Sus paredes celestes están decoradas con pósters de animes populares y cuadros de temática astrológica."
+    "Su cuarto está sorprendentemente ordenado para alguien que parece tan deprimida. Desde luego, más que el mío. Sus paredes celestes están decoradas con pósters de animes populares y cuadros de temática astrológica."
 
 # ba_chp5:1601
 translate es badAppleChapter5_2fe287eb:
@@ -1942,7 +1942,7 @@ translate es badAppleChapter5_4e9bfdf5:
 # ba_chp5:1611
 translate es badAppleChapter5_8c0f0022:
 
-    "La pregunta tímida de Stella me hace darme cuenta de que básicamente me he quedado mirando su cuarto un par de segundos."
+    "La pregunta tímida de Stella me hace caer en la cuenta de que me he quedado embobado mirando su cuarto un par de segundos."
 
 # ba_chp5:1613
 translate es badAppleChapter5_667eb9d4:
@@ -1992,7 +1992,7 @@ translate es badAppleChapter5_8182c19d:
 # ba_chp5:1647
 translate es badAppleChapter5_c76ae41a:
 
-    A "¿Estás segura? No tenemos que hacerlo si-"
+    A "¿Estás segura? No tenemos por qué hablar de eso si-"
 
 # ba_chp5:1651
 translate es badAppleChapter5_6abae105:
@@ -2037,7 +2037,7 @@ translate es badAppleChapter5_ea02d66b:
 # ba_chp5:1677
 translate es badAppleChapter5_09b1179d:
 
-    "Lo que le cuento hace que la estego agache la cabeza, con el ceño triste, aunque no le sale ni una lágrima."
+    "Lo que le cuento hace que la estego agache la cabeza, con cara triste, aunque no le sale ni una lágrima."
 
 # ba_chp5:1681
 translate es badAppleChapter5_3063fbc4:
@@ -2067,7 +2067,7 @@ translate es badAppleChapter5_2b8b35f2:
 # ba_chp5:1691
 translate es badAppleChapter5_ab61afc2:
 
-    "Su mano agarra el edredón y lo aprieta como una de esas pelotas antiestrés que venden en las tiendas de regalos."
+    "Agarra el edredón y lo aprieta como una de esas pelotas antiestrés que venden en las tiendas de regalos."
 
 # ba_chp5:1693
 translate es badAppleChapter5_e22f5a52:
@@ -2097,7 +2097,7 @@ translate es badAppleChapter5_ef50bc53:
 # ba_chp5:1707
 translate es badAppleChapter5_6a40c98b:
 
-    St "La clase acababa de empezar y parecía un día como cualquier otro. Naomi no paraba de hablar de sí misma porque ella y Naser habían sido rey y reina del baile. P-pero…"
+    St "Las clases acababan de empezar y parecía un día como cualquier otro. Naomi no paraba de hablar de sí misma porque ella y Naser habían sido rey y reina del baile. P-pero…"
 
 # ba_chp5:1711
 translate es badAppleChapter5_51c979af:
@@ -2117,7 +2117,7 @@ translate es badAppleChapter5_3aedddd4:
 # ba_chp5:1719
 translate es badAppleChapter5_aa2f76e4:
 
-    "Siento un escalofrío extraño por todo el cuerpo y el corazón se me hunde cada vez más."
+    "Siento un escalofrío extraño por todo el cuerpo y se me encoge el corazón cada vez más."
 
 # ba_chp5:1721
 translate es badAppleChapter5_1ce242d1:
@@ -2152,7 +2152,7 @@ translate es badAppleChapter5_47cb58aa:
 # ba_chp5:1735
 translate es badAppleChapter5_eb10c11d:
 
-    "Mi mente se llena de contradicciones; cada pregunta y cada miedo que tengo giran como un tornado."
+    "Se me llena la cabeza de contradicciones; cada pregunta y cada miedo que tengo giran como un tornado."
 
 # ba_chp5:1737
 translate es badAppleChapter5_58dc10e2:
@@ -2202,7 +2202,7 @@ translate es badAppleChapter5_86e6197d:
 # ba_chp5:1755
 translate es badAppleChapter5_df5ce68a:
 
-    "Mi mano encuentra la suya y ella la aprieta mientras sigue respirando hondo para recuperar la calma y dejar de temblar."
+    "Le tomo la mano y ella me la aprieta mientras sigue respirando hondo para recuperar la calma y dejar de temblar."
 
 # ba_chp5:1757
 translate es badAppleChapter5_27a67f1d:
@@ -2262,7 +2262,7 @@ translate es badAppleChapter5_99642279:
 # ba_chp5:1782
 translate es badAppleChapter5_29eab2a2:
 
-    "La presa por fin se rompe y Stella llora en silencio tras contar una de las cosas más dolorosas que alguien puede vivir. Su fiel perrita se acurruca en la cama a su derecha, intentando consolarla. Las lágrimas le corren por la mejilla como lluvia de un cielo gris."
+    "Por fin se rompe el dique y Stella llora en silencio tras contar una de las cosas más dolorosas que alguien puede vivir. Su fiel perrita se acurruca en la cama a su derecha, intentando consolarla. Las lágrimas le corren por la mejilla como lluvia de un cielo gris."
 
 # ba_chp5:1784
 translate es badAppleChapter5_ae2b5012:
@@ -2307,7 +2307,7 @@ translate es badAppleChapter5_75d139c8:
 # ba_chp5:1809
 translate es badAppleChapter5_628da125:
 
-    A "Debí ser mejor… Lo siento mucho, Stella…"
+    A "Debí portarme mejor… Lo siento mucho, Stella…"
 
 # ba_chp5:1813
 translate es badAppleChapter5_8795a580:
@@ -2337,7 +2337,7 @@ translate es badAppleChapter5_35b3b904:
 # ba_chp5:1827
 translate es badAppleChapter5_bfdfd467:
 
-    St "Ya te dije que te perdono. No creo que el destino haya sido más amable contigo mientras crecías."
+    St "Ya te dije que te perdono. No creo que el destino haya sido más amable contigo de pequeño."
 
 # ba_chp5:1833
 translate es badAppleChapter5_2bf8a967:
@@ -2367,7 +2367,7 @@ translate es badAppleChapter5_b70b3f97:
 # ba_chp5:1845
 translate es badAppleChapter5_8dea5c53:
 
-    "De lo cegado que estaba por la apatía y el miedo, que no me dejaban ver que había tantas personas que solo querían ser mis amigos."
+    "De lo ciego que me tenían la apatía y el miedo: no veía que había tantas personas que solo querían ser mis amigos."
 
 # ba_chp5:1847
 translate es badAppleChapter5_893bd26c:
@@ -2407,12 +2407,12 @@ translate es badAppleChapter5_e6d215ef:
 # ba_chp5:1871
 translate es badAppleChapter5_7b7d1895:
 
-    St "¿Por qué? ¿Por qué dirías eso de ti mismo?"
+    St "¿Por qué? ¿Por qué dices eso de ti mismo?"
 
 # ba_chp5:1873
 translate es badAppleChapter5_ecb196d5:
 
-    "Me da miedo contárselo. Me preocupa asustarla o hacerla sentir peor solo con contarle lo jodida que ha sido mi vida. Cómo me convertí en un cascarón roto de hombre, hasta que... ella y Rosa volvieron a mi vida."
+    "Me da miedo contárselo. Me preocupa asustarla o hacerla sentir peor solo con contarle lo jodida que ha sido mi vida. Cómo me convertí en un despojo humano, hasta que... ella y Rosa volvieron a mi vida."
 
 # ba_chp5:1875
 translate es badAppleChapter5_8bdff15b:
@@ -2442,12 +2442,12 @@ translate es badAppleChapter5_cb4e2ead:
 # ba_chp5:1887
 translate es badAppleChapter5_5e59f133:
 
-    A "También vi a Naser, la mirada que me dio justo antes de morir… No me la puedo sacar de la cabeza."
+    A "También vi a Naser, la mirada que me echó justo antes de morir… No me la puedo sacar de la cabeza."
 
 # ba_chp5:1889
 translate es badAppleChapter5_4512fcc3:
 
-    "Cierro los ojos por instinto e intento contener las lágrimas con cada fibra de mi ser, y cada segundo se vuelve más difícil."
+    "Cierro los ojos por instinto e intento contener las lágrimas con cada fibra de mi ser, y cada segundo me cuesta más."
 
 # ba_chp5:1891
 translate es badAppleChapter5_a8111964:
@@ -2467,7 +2467,7 @@ translate es badAppleChapter5_7db88069:
 # ba_chp5:1899
 translate es badAppleChapter5_4afeb911:
 
-    "Intento terminar, pero no me salen las palabras, por más que lo intento."
+    "Intento terminar, pero no me salen las palabras, por más que me esfuerce."
 
 # ba_chp5:1901
 translate es badAppleChapter5_1e120dfb:
@@ -2492,7 +2492,7 @@ translate es badAppleChapter5_6d1dd15b:
 # ba_chp5:1909
 translate es badAppleChapter5_36de822b:
 
-    "A estas alturas, el que está al borde de las lágrimas soy {i}yo{/i}."
+    "A estas alturas, yo {i}también{/i} estoy al borde de las lágrimas."
 
 # ba_chp5:1911
 translate es badAppleChapter5_44afef25:
@@ -2512,7 +2512,7 @@ translate es badAppleChapter5_ff6a21eb:
 # ba_chp5:1930
 translate es badAppleChapter5_a00b784d:
 
-    "La tristeza le aprieta la voz, aunque habla con claridad y sin lágrimas."
+    "Tiene la voz cargada de tristeza, aunque habla con claridad y sin lágrimas."
 
 # ba_chp5:1932
 translate es badAppleChapter5_e8817caa:
@@ -2522,7 +2522,7 @@ translate es badAppleChapter5_e8817caa:
 # ba_chp5:1934
 translate es badAppleChapter5_a154c73b:
 
-    "No podría estar más en desacuerdo, pero aun así sus palabras me toman por sorpresa."
+    "No estoy nada de acuerdo, pero aun así sus palabras me toman por sorpresa."
 
 # ba_chp5:1936
 translate es badAppleChapter5_ff9f2810:
@@ -2567,7 +2567,7 @@ translate es badAppleChapter5_45fd0aa9:
 # ba_chp5:1966
 translate es badAppleChapter5_835333f9:
 
-    "Cuatro palabras son todo lo que hace falta para que todo el miedo que sentí hoy, cada remordimiento y cada pizca de dolor desaparezcan."
+    "Bastan cuatro palabras para que todo el miedo que sentí hoy, cada remordimiento y cada pizca de dolor desaparezcan."
 
 # ba_chp5:1968
 translate es badAppleChapter5_c6c0ea20:
@@ -2592,7 +2592,7 @@ translate es badAppleChapter5_65186f54:
 # ba_chp5:1983
 translate es badAppleChapter5_15d3372c:
 
-    "Y sin decir nada más, Stella empieza a inclinarse apenas un poco hacia mí, y mi instinto me empuja a imitarla. Parece una eternidad mientras acortamos la distancia, hasta que por fin nuestros labios se entrelazan."
+    "Y sin decir nada más, Stella empieza a inclinarse apenas un poco hacia mí, y mi instinto me empuja a imitarla. Parece una eternidad mientras acortamos la distancia, hasta que por fin nuestros labios se encuentran."
 
 # ba_chp5:1985
 translate es badAppleChapter5_2d2be9b9:

@@ -23,8 +23,8 @@ Necesitas tener ya instalados:
 
 1. Si todavía no tienes el mod, instálalo primero: descomprímelo dentro de `game\mods\`, de modo que exista `game\mods\BadAppleMod\metadata.json`.
 2. Cierra el juego.
-3. Descomprime `BadApple-ES-1.0.zip`. Dentro hay una carpeta llamada `BadAppleMod`.
-4. Copia esa carpeta `BadAppleMod` dentro de `game\mods\`. Windows avisará de que ya existe una carpeta con ese nombre y preguntará si quieres combinarlas: di que sí. No preguntará por reemplazar archivos, porque no hay ninguno repetido.
+3. Descomprime el zip del parche (`BadApple-ES-1.1.zip`). Dentro hay una carpeta llamada `BadAppleMod`.
+4. Copia esa carpeta `BadAppleMod` dentro de `game\mods\`. Windows avisará de que ya existe una carpeta con ese nombre y preguntará si quieres combinarlas: di que sí. No preguntará por reemplazar archivos, porque no hay ninguno repetido. **Si ya tenías instalada una versión anterior de este parche**, sí preguntará: acepta reemplazar. Solo se reemplazan los archivos del propio parche (los de `es` y `metadata_es.json`), nunca los del mod.
 5. Abre el juego y pon el idioma en **Español** (menú `Language`).
 6. Entra en **Mods**. Si Bad Apple sale apagado, marca la casilla que tiene a su izquierda y pulsa **Recargar Mods**. Después pulsa **Bad Apple**.
 
@@ -109,9 +109,17 @@ No es una traducción automática frase por frase. Se trabajó así:
 
 - Antes de traducir se leyeron los seis capítulos enteros para fijar la voz de cada personaje, quién tutea a quién, el vocabulario y las frases que vuelven a lo largo de la historia.
 - Cada capítulo pasó después por una revisión independiente, también con IA, que comparó cada línea con el original. Salieron 131 observaciones y se corrigieron 175 líneas.
+- Un fan jugó la versión 1.0 y encontró frases correctas pero que sonaban a traducción. Para la 1.1 se hicieron dos pasadas de naturalidad: se leyó todo en español, como lo lee el jugador, y se reescribieron 418 líneas para que suenen a español hablado sin cambiar lo que dicen.
 - Se recorrió el mod entero dentro del juego real para comprobar que todas las líneas salen en español y que ningún texto se sale del cuadro.
 
-Lo que no tiene es una corrección completa hecha por una persona, ni una partida jugada de principio a fin con calma, así que puede quedar alguna frase rara o un matiz perdido. Si encuentras algo, [abre un aviso](../../issues) con la frase y se corrige.
+Lo que no tiene es una corrección completa hecha por una persona, así que puede quedar alguna frase rara o un matiz perdido. Si encuentras algo, [abre un aviso](../../issues) con la frase y se corrige.
+
+## Versiones
+
+| Versión | Qué cambió |
+|---|---|
+| 1.1 | Dos pasadas de naturalidad: 418 líneas reescritas para que suenen a español hablado (calcos del inglés, giros que obligaban a releer, interjecciones y horas que se habían quedado en inglés). Ninguna línea cambia de sentido. |
+| 1.0 | Primera versión: los seis capítulos completos. |
 
 ## Otras traducciones
 
@@ -131,4 +139,4 @@ El mod y su texto original son de sus autores. Snoot Game comparte su contenido 
 
 ---
 
-**English:** Unofficial Latin American Spanish fan translation patch for Team Starlight's *Bad Apple*, a Snoot Game mod based on Umbruhh's fanfic. AI-made (Claude), reviewed chapter by chapter and tested in-engine, not human-proofread. It adds translation files inside the mod folder and does not include, replace or modify any mod file. All credit for the original work belongs to its authors.
+**English:** Unofficial Latin American Spanish fan translation patch for Team Starlight's *Bad Apple*, a Snoot Game mod based on Umbruhh's fanfic. AI-made (Claude), reviewed chapter by chapter, polished for natural Spanish after player feedback, and tested in-engine; not human-proofread. It adds translation files inside the mod folder and does not include, replace or modify any mod file. All credit for the original work belongs to its authors.

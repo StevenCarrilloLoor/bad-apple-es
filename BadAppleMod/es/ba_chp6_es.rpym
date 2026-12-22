@@ -1,5 +1,5 @@
 # Bad Apple - traduccion al espanol latinoamericano (ba_chp6)
-# Version del parche: 1.0 (2026-11-22)
+# Version del parche: 1.1 (2026-12-18)
 # Para: Bad Apple (Team Starlight) sobre Snoot Game Patch 14 (Ren'Py 8.3.7.25031702)
 #
 # Capa de traduccion independiente: no modifica ningun archivo del mod ni del juego.
@@ -22,12 +22,12 @@ translate es badAppleChapter6_a0e131d6:
 # ba_chp6:32
 translate es badAppleChapter6_59cde802:
 
-    "Repito las palabras en mi cabeza como un mantra, pero no sirven de nada para calmar mis nervios."
+    "Repito las palabras en mi cabeza como un mantra, pero no sirven de nada para calmarme los nervios."
 
 # ba_chp6:34
 translate es badAppleChapter6_fd6f5a8b:
 
-    "Sobre todo porque casi no oigo mis propios pensamientos entre el parloteo de mis compañeros, que hablan todos a la vez."
+    "Sobre todo porque casi no me oigo ni pensar entre el parloteo de mis compañeros, que hablan todos a la vez."
 
 # ba_chp6:40
 translate es badAppleChapter6_2c2e53eb:
@@ -72,7 +72,7 @@ translate es badAppleChapter6_3a616808:
 # ba_chp6:62
 translate es badAppleChapter6_fa933a4c:
 
-    "La atención de la clase se va hacia una voz que entra de golpe por la puerta al abrirse: es nada menos que nuestra profesora titular, que camina hacia el escritorio que domina el aula llena de adolescentes distraídos."
+    "Toda la clase se vuelve hacia una voz que entra de golpe por la puerta al abrirse: es nada menos que nuestra profesora titular, que camina hacia el escritorio que domina el aula llena de adolescentes distraídos."
 
 # ba_chp6:64
 translate es badAppleChapter6_9eb7c8d7:
@@ -92,7 +92,7 @@ translate es badAppleChapter6_b594c956:
 # ba_chp6:70
 translate es badAppleChapter6_15845c35:
 
-    "Practiqué todo el fin de semana, pero aun así no puedo evitar sentir terror. Esa sensación de que el mundo a mi alrededor se vuelve enorme mientras yo me encojo."
+    "Practiqué todo el fin de semana, pero aun así siento terror. Esa sensación de que el mundo a mi alrededor se vuelve enorme mientras yo me encojo."
 
 # ba_chp6:72
 translate es badAppleChapter6_dec4c360:
@@ -112,7 +112,7 @@ translate es badAppleChapter6_ee2f5ba4:
 # ba_chp6:78
 translate es badAppleChapter6_03c76ca6:
 
-    "La profesora Prockling lee en voz alta mientras toma una hoja suelta de su escritorio, y se detiene un momento a revisar su contenido."
+    "La profesora Prockling lee en voz alta mientras toma una hoja suelta de su escritorio, y se detiene un momento a revisarla."
 
 # ba_chp6:80
 translate es badAppleChapter6_2457bf73:
@@ -132,7 +132,7 @@ translate es badAppleChapter6_fd8a6c79:
 # ba_chp6:86
 translate es badAppleChapter6_c0b04f24:
 
-    "Algunos me miran con lástima, desprecio e indiferencia, y muy pocos con verdadera curiosidad en la cara."
+    "Algunos me miran con lástima, desprecio o indiferencia, y muy pocos con verdadera curiosidad en la cara."
 
 # ba_chp6:88
 translate es badAppleChapter6_5e520c14:
@@ -162,7 +162,7 @@ translate es badAppleChapter6_88d549e8:
 # ba_chp6:119
 translate es badAppleChapter6_fc9de455:
 
-    "Pasa un minuto mientras tecleo torpemente en la laptop que tengo delante: abro Parapoint y me aseguro de que esté conectada al proyector. No puedo permitirme errores ahora. Cuando mi dedo deja el teclado por última vez, aparece frente a mí la portada."
+    "Pasa un minuto mientras tecleo torpemente en la laptop que tengo delante: abro Parapoint y me aseguro de que esté conectada al proyector. No puedo permitirme errores ahora. Cuando levanto el dedo del teclado por última vez, aparece frente a mí la portada."
 
 # ba_chp6:121
 translate es badAppleChapter6_aab72c12:
@@ -187,7 +187,7 @@ translate es badAppleChapter6_ba70801b:
 # ba_chp6:127
 translate es badAppleChapter6_9977019b:
 
-    "Cuando me doy vuelta, veo una réplica gigante de la portada en el proyector, lo que confirma que todo está bien conectado."
+    "Cuando me doy vuelta, veo la portada proyectada en grande, lo que confirma que todo está bien conectado."
 
 # ba_chp6:129
 translate es badAppleChapter6_fbccb695:
@@ -197,7 +197,7 @@ translate es badAppleChapter6_fbccb695:
 # ba_chp6:131
 translate es badAppleChapter6_4e2149e3:
 
-    "Pero cada paso que doy se siente pesado, como si me hundiera en concreto, como si mi cuerpo intentara impedir que me mueva, por más que me esfuerce."
+    "Pero cada paso que doy me pesa, como si me hundiera en concreto, como si mi cuerpo intentara impedir que me mueva, por más que me esfuerce."
 
 # ba_chp6:133
 translate es badAppleChapter6_2062f28a:
@@ -212,7 +212,7 @@ translate es badAppleChapter6_d92476ab:
 # ba_chp6:140
 translate es badAppleChapter6_e38e190e:
 
-    "Saludo a la clase con timidez mientras me doy vuelta y veo a más de una docena de personas de mi edad mirándome, cada una con una expresión distinta."
+    "Saludo a la clase con timidez y, al darme vuelta, veo a más de una docena de personas de mi edad mirándome, cada una con una expresión distinta."
 
 # ba_chp6:144
 translate es badAppleChapter6_235b5ff8:
@@ -287,7 +287,7 @@ translate es badAppleChapter6_2689f154:
 # ba_chp6:222
 translate es badAppleChapter6_759f2635:
 
-    "Siento cómo se intensifica el juicio en sus miradas y cómo las burlas se vuelven más evidentes. Es cuestión de tiempo para que empiecen a insultarme otra vez."
+    "Siento cómo sus miradas me juzgan cada vez más y cómo las burlas se vuelven más evidentes. Es cuestión de tiempo que empiecen a insultarme otra vez."
 
 # ba_chp6:224
 translate es badAppleChapter6_ad34b6b4:
@@ -327,7 +327,7 @@ translate es badAppleChapter6_ae5774c8:
 # ba_chp6:256
 translate es badAppleChapter6_927c5785:
 
-    "Sus insultos me abruman tanto que apenas puedo fijarme en el mundo a mi alrededor, y se me empiezan a llenar los ojos de lágrimas."
+    "Sus insultos me abruman tanto que apenas puedo fijarme en lo que pasa a mi alrededor, y se me empiezan a llenar los ojos de lágrimas."
 
 # ba_chp6:258
 translate es badAppleChapter6_7431a827:
@@ -347,7 +347,7 @@ translate es badAppleChapter6_33709709:
 # ba_chp6:280
 translate es badAppleChapter6_011e0a73:
 
-    "Mis piernas se ponen en piloto automático y salgo corriendo del aula, mientras las lágrimas me empiezan a caer como cascadas."
+    "Las piernas se me mueven solas y salgo corriendo del aula, mientras las lágrimas me empiezan a caer como cascadas."
 
 # ba_chp6:282
 translate es badAppleChapter6_4300e951:
@@ -362,7 +362,7 @@ translate es badAppleChapter6_5907f6d1:
 # ba_chp6:286
 translate es badAppleChapter6_60aa915a:
 
-    "Cuanto más me alejo del aula, más débil se oye su voz, hasta que ya no entiendo nada de lo que dice después."
+    "Cuanto más me alejo del aula, más débil se oye su voz, hasta que ya no entiendo nada de lo que dice."
 
 # ba_chp6:288
 translate es badAppleChapter6_091c4e82:
@@ -372,12 +372,12 @@ translate es badAppleChapter6_091c4e82:
 # ba_chp6:343
 translate es badAppleChapter6_838cc5bd:
 
-    "Mientras avanzo por el pasillo, paso junto a un puñado de alumnos, testigos de la perdedora fanática del anime que huye llorando. Me miran confundidos, pero sé lo que de verdad están pensando."
+    "Mientras avanzo por el pasillo, paso junto a un puñado de alumnos, que ven a la perdedora fanática del anime huir llorando. Me miran confundidos, pero sé lo que de verdad están pensando."
 
 # ba_chp6:345
 translate es badAppleChapter6_d3108197:
 
-    "{i}Awww, ¿otra vez molestaron a la otaku estúpida? ¡Debería hacernos un favor a todos y matarse de una vez!{/i}"
+    "{i}Aaay, ¿otra vez molestaron a la otaku estúpida? ¡Debería hacernos un favor a todos y matarse de una vez!{/i}"
 
 # ba_chp6:347
 translate es badAppleChapter6_6510a595:
@@ -407,7 +407,7 @@ translate es badAppleChapter6_d0360730:
 # ba_chp6:369
 translate es badAppleChapter6_7733bd50:
 
-    "¿Por qué la gente tiene que ser tan cruel? El anime fue una parte enorme de mi vida mientras crecía. Me dio tanta alegría en los días más oscuros."
+    "¿Por qué la gente tiene que ser tan cruel? El anime fue una parte muy importante de mi vida mientras crecía. Me dio tanta alegría en los días más oscuros."
 
 # ba_chp6:371
 translate es badAppleChapter6_2f5a990f:
@@ -417,7 +417,7 @@ translate es badAppleChapter6_2f5a990f:
 # ba_chp6:373
 translate es badAppleChapter6_3d8316a9:
 
-    "No es la primera vez que me atormentan por ser quien soy. Aunque haya gente que me trató con cariño, como mis padres o Sage, eso apenas alivia el dolor."
+    "No es la primera vez que me atormentan por ser quien soy. Aunque hay gente que me trató con cariño, como mis padres o Sage, eso apenas alivia el dolor."
 
 # ba_chp6:375
 translate es badAppleChapter6_7ca86cbd:
@@ -452,7 +452,7 @@ translate es badAppleChapter6_498bb897:
 # ba_chp6:401
 translate es badAppleChapter6_01b0c110:
 
-    "Miro a la figura que tengo delante: una chica aquilops anaranjada, más o menos de mi edad, con un vestido de flores precioso. Al ver mi sobresalto, en su cara aparece una mirada preocupada y a la vez de disculpa."
+    "Miro a la figura que tengo delante: una chica aquilops anaranjada, más o menos de mi edad, con un vestido de flores precioso. Al ver mi sobresalto, pone cara de preocupación y de disculpa a la vez."
 
 # ba_chp6:403
 translate es badAppleChapter6_e50cdc17:
@@ -487,7 +487,7 @@ translate es badAppleChapter6_4ef58e0d:
 # ba_chp6:417
 translate es badAppleChapter6_fd79d8e3:
 
-    "Suelto un suspiro: su pregunta me recuerda el maltrato que sufrí de mis compañeros hace apenas unos momentos."
+    "Suelto un suspiro: su pregunta me recuerda lo mal que me trataron mis compañeros hace apenas unos momentos."
 
 # ba_chp6:421
 translate es badAppleChapter6_25f17846:
@@ -527,7 +527,7 @@ translate es badAppleChapter6_349970bc:
 # ba_chp6:437
 translate es badAppleChapter6_809d0a62:
 
-    "¿Quizás puedo contárselo sin peligro?"
+    "¿Será seguro contárselo?"
 
 # ba_chp6:439
 translate es badAppleChapter6_f3b596f7:
@@ -537,7 +537,7 @@ translate es badAppleChapter6_f3b596f7:
 # ba_chp6:443
 translate es badAppleChapter6_bbbef30c:
 
-    "Se me quiebra la voz y me cuesta seguir, pero la expresión de Rosa muestra que ya sabe lo que voy a decir."
+    "Se me quiebra la voz y me cuesta seguir, pero por la cara de Rosa se nota que ya sabe lo que voy a decir."
 
 # ba_chp6:445
 translate es badAppleChapter6_e4fb6257:
@@ -557,7 +557,7 @@ translate es badAppleChapter6_504fe08f:
 # ba_chp6:453
 translate es badAppleChapter6_969e80a5:
 
-    "Es muy raro poder hablar de mis pasatiempos y no solo no ser juzgada, sino que encima alguien se identifique conmigo."
+    "Pocas veces puedo hablar de mis pasatiempos sin que me juzguen, y mucho menos que alguien se identifique conmigo."
 
 # ba_chp6:457
 translate es badAppleChapter6_4aed492d:
@@ -567,7 +567,7 @@ translate es badAppleChapter6_4aed492d:
 # ba_chp6:459
 translate es badAppleChapter6_c9e37d5d:
 
-    Ro "¡Sí! Me encantaba ver Dragon Ball Z cuando era niña; aparte de eso, ¡he visto algunas otras series de vez en cuando!"
+    Ro "¡Sí! Me encantaba ver Dragon Ball Z cuando era niña, y aparte de esa, ¡he visto otras series de vez en cuando!"
 
 # ba_chp6:463
 translate es badAppleChapter6_5dadd58c:
@@ -592,7 +592,7 @@ translate es badAppleChapter6_4f94c5b1:
 # ba_chp6:475
 translate es badAppleChapter6_efc9e21f:
 
-    "Cuando empecé a sentirme más cómoda, empecé a contarle lo sola que me había sentido desde primer año, con Sage como mi única amiga de verdad."
+    "Cuando ya estaba más cómoda, empecé a contarle lo sola que me había sentido desde primer año, con Sage como mi única amiga de verdad."
 
 # ba_chp6:479
 translate es badAppleChapter6_b7a64bcc:
@@ -617,7 +617,7 @@ translate es badAppleChapter6_32318799:
 # ba_chp6:494
 translate es badAppleChapter6_c16c8e61:
 
-    "El altavoz de la escuela resuena por los pasillos y aparta mi atención de mi nueva amiga."
+    "El altavoz de la escuela resuena por los pasillos y me distrae de mi nueva amiga."
 
 # ba_chp6:496
 translate es badAppleChapter6_9cfbca29:
@@ -672,7 +672,7 @@ translate es badAppleChapter6_ed9cce82:
 # ba_chp6:523
 translate es badAppleChapter6_8683af56:
 
-    Ro "¡Muy bueno! ¡Te espero en la cafetería cuando suene el timbre!"
+    Ro "¡Muy bien! ¡Te espero en la cafetería cuando suene el timbre!"
 
 # ba_chp6:525
 translate es badAppleChapter6_71ca57c5:
@@ -697,7 +697,7 @@ translate es badAppleChapter6_bab0f5e9:
 # ba_chp6:557
 translate es badAppleChapter6_2ac425b3:
 
-    "Durante meses no he sentido más que dolor y soledad, hundiéndome cada vez más en un mar de duelo que me convirtió en un cascarón ambulante de hombre. Me he sentido así durante tanto tiempo."
+    "Durante meses no he sentido más que dolor y soledad, hundiéndome cada vez más en un mar de duelo que me convirtió en un muerto en vida. Me he sentido así durante tanto tiempo."
 
 # ba_chp6:559
 translate es badAppleChapter6_e99de0ba:
@@ -707,7 +707,7 @@ translate es badAppleChapter6_e99de0ba:
 # ba_chp6:561
 translate es badAppleChapter6_2cd20977:
 
-    "Me siento libre. Todas las preocupaciones y las cargas que me atormentaban a cada instante palidecen al lado de la dicha en la que me encuentro."
+    "Me siento libre. Todas las preocupaciones y las cargas que me atormentaban a cada instante palidecen al lado de esta dicha."
 
 # ba_chp6:563
 translate es badAppleChapter6_08cf919e:
@@ -772,7 +772,7 @@ translate es badAppleChapter6_edd0d3d3:
 # ba_chp6:602
 translate es badAppleChapter6_bef09759:
 
-    "Mientras me quedo completamente pasmado, Stella estalla en un ataque de risa y le cuesta no perder el equilibrio encima de mí."
+    "Me quedo completamente pasmado. Stella estalla en un ataque de risa y le cuesta mantener el equilibrio encima de mí."
 
 # ba_chp6:608
 translate es badAppleChapter6_848c30ba:
@@ -802,7 +802,7 @@ translate es badAppleChapter6_565dca6d:
 # ba_chp6:620
 translate es badAppleChapter6_5ad7f0f9:
 
-    "Aunque de pie no es mucho más baja que yo, en mis brazos se siente pequeña y delicada. Me quedan unas ganas enormes de protegerla y cuidarla; el deseo me arde por dentro como un infierno."
+    "Aunque de pie no es mucho más baja que yo, la siento pequeña y delicada en mis brazos. Me dan unas ganas enormes de protegerla y cuidarla; el deseo me arde por dentro como un infierno."
 
 # ba_chp6:622
 translate es badAppleChapter6_142fd645:
@@ -817,7 +817,7 @@ translate es badAppleChapter6_ee23f834:
 # ba_chp6:626
 translate es badAppleChapter6_858a11ba:
 
-    "En silencio, mi mente busca a toda prisa de qué hablar, hasta que veo lo primero que hay en su cuarto: ¿una PachyStation 5? ¿Cómo consiguió una de esas, por cierto?"
+    "En silencio, busco a toda prisa de qué hablar, hasta que me fijo en lo primero que veo en su cuarto: ¿una PachyStation 5? ¿Cómo consiguió una de esas, por cierto?"
 
 # ba_chp6:630
 translate es badAppleChapter6_1c29842f:
@@ -882,7 +882,7 @@ translate es badAppleChapter6_949edcc5:
 # ba_chp6:664
 translate es badAppleChapter6_b297287e:
 
-    "Antes de que Stella termine, un crujido llena el aire: la puerta junto al cuadro se abre y entra el papá de Stella."
+    "Antes de que Stella termine, se oye un crujido: la puerta junto al cuadro se abre y entra el papá de Stella."
 
 # ba_chp6:672
 translate es badAppleChapter6_78dcd468:
@@ -892,7 +892,7 @@ translate es badAppleChapter6_78dcd468:
 # ba_chp6:674
 translate es badAppleChapter6_e3349ef3:
 
-    "Sus ojos recorren la escena."
+    "Recorre la escena con la mirada."
 
 # ba_chp6:676
 translate es badAppleChapter6_10da67b1:
@@ -907,7 +907,7 @@ translate es badAppleChapter6_0083c38e:
 # ba_chp6:680
 translate es badAppleChapter6_96e5e272:
 
-    "Me quedo ahí congelado, con el miedo envolviéndome entero, mientras recuerdo con dolor la última vez que estuve en el cuarto de la hija de alguien."
+    "Me quedo ahí congelado; el miedo me invade entero mientras recuerdo con dolor la última vez que estuve en el cuarto de la hija de alguien."
 
 # ba_chp6:689
 translate es badAppleChapter6_5d182d60:
@@ -987,7 +987,7 @@ translate es badAppleChapter6_4a30656f:
 # ba_chp6:745
 translate es badAppleChapter6_3c810249:
 
-    "A Stella se le pone una cara pensativa, como si buscara dentro de su mente lo que va a decir."
+    "Stella pone cara pensativa, como si buscara en su cabeza lo que va a decir."
 
 # ba_chp6:747
 translate es badAppleChapter6_356a0b8c:
@@ -1007,17 +1007,17 @@ translate es badAppleChapter6_fae1d299:
 # ba_chp6:753
 translate es badAppleChapter6_1bc8b1d1:
 
-    "Una parte de mí se sorprende de que lo pregunte. En las semanas desde que nos reencontramos, casi no la he oído hablar de astrología."
+    "Me sorprende un poco que lo pregunte. En estas semanas, desde que nos reencontramos, casi no la he oído hablar de astrología."
 
 # ba_chp6:755
 translate es badAppleChapter6_e5eaea89:
 
-    "Claro, lo que ha estado pintando tiene una clara influencia del arte que se ve en esas cosas ocultistas que le gustan. Aun así, no la he oído mencionarlo directamente."
+    "Es cierto que lo que ha estado pintando tiene una clara influencia del arte que se ve en esas cosas ocultistas que le gustan. Aun así, no la he oído mencionarlo directamente."
 
 # ba_chp6:757
 translate es badAppleChapter6_2bc4e666:
 
-    "En el Instituto Volcano, la astrología era una parte enorme de quién era ella, desde el primer momento en que nos conocimos. Me la crucé en un pasillo y me habló de forma críptica mientras me enseñaba una de sus cartas, sin más explicación."
+    "En el Instituto Volcano, la astrología era una parte enorme de su identidad, desde el primer momento en que nos conocimos. Me la crucé en un pasillo y me habló de forma críptica mientras me enseñaba una de sus cartas, sin más explicación."
 
 # ba_chp6:759
 translate es badAppleChapter6_168bf41d:
@@ -1087,7 +1087,7 @@ translate es badAppleChapter6_3812b4a7:
 # ba_chp6:789
 translate es badAppleChapter6_eb9daa75:
 
-    "Emociones que solo se hacen más fuertes cuando nuestros labios vuelven a encontrarse. Es tan revitalizante como la primera vez."
+    "Emociones que solo se hacen más fuertes cuando nuestros labios vuelven a encontrarse. Me hace sentir tan vivo como la primera vez."
 
 # ba_chp6:791
 translate es badAppleChapter6_4d4da279:
@@ -1107,7 +1107,7 @@ translate es badAppleChapter6_be8986f2:
 # ba_chp6:799
 translate es badAppleChapter6_91d502cf:
 
-    "Siempre habrá una parte de mí que ame a Fang, pero aun así me quedan sentimientos encontrados."
+    "Siempre habrá una parte de mí que ame a Fang, pero aun así tengo sentimientos encontrados."
 
 # ba_chp6:801
 translate es badAppleChapter6_89740f90:
@@ -1192,7 +1192,7 @@ translate es badAppleChapter6_a61b8883:
 # ba_chp6:874
 translate es badAppleChapter6_dc6efc81:
 
-    "La melancolía ya reemplazó el entusiasmo de su voz, y mi mano no pierde tiempo en buscar la suya."
+    "La melancolía ya reemplazó el entusiasmo de su voz, y enseguida le busco la mano."
 
 # ba_chp6:876
 translate es badAppleChapter6_57019f0b:
@@ -1217,7 +1217,7 @@ translate es badAppleChapter6_a7addfb2:
 # ba_chp6:886
 translate es badAppleChapter6_2c039e6b:
 
-    "Espera que me enfurezca con ella por ocultarme algo tan trivial como una carta. Pero no encuentro ni una pizca de enojo en mí. O sea, tampoco es que lo hubiera entendido aunque me lo hubiera dicho."
+    "Espera que me enfurezca con ella por ocultarme algo tan trivial como una carta. Pero no siento ni una pizca de enojo. O sea, tampoco es que lo hubiera entendido aunque me lo hubiera dicho."
 
 # ba_chp6:888
 translate es badAppleChapter6_93bef101:
@@ -1267,7 +1267,7 @@ translate es badAppleChapter6_98703592:
 # ba_chp6:953
 translate es badAppleChapter6_9f6019aa:
 
-    "Stella se pone a mi lado para que los dos miremos hacia el mismo lado. Tiene sentido, con todo eso de las cartas ‘al derecho’ e ‘invertidas’."
+    "Stella se pone a mi lado para que los dos miremos en la misma dirección. Tiene sentido, con todo eso de las cartas ‘al derecho’ e ‘invertidas’."
 
 # ba_chp6:955
 translate es badAppleChapter6_c1789078:
@@ -1312,7 +1312,7 @@ translate es badAppleChapter6_12702fd9:
 # ba_chp6:984
 translate es badAppleChapter6_2abb5809:
 
-    "Sin pensarlo mucho, elijo la que está más a la derecha. Stella sonríe entusiasmada y la acerca hacia ella, separándola del resto. Luego agarra rápido una carta del centro, sonriendo con una alegría que apenas contiene en cada movimiento."
+    "Sin pensarlo mucho, elijo la que está más a la derecha. Stella sonríe entusiasmada y la acerca hacia ella, separándola del resto. Luego agarra rápido una carta del centro, sonriente, y en cada movimiento se le nota una alegría que apenas contiene."
 
 # ba_chp6:999
 translate es badAppleChapter6_a8abc1e7:
@@ -1342,7 +1342,7 @@ translate es badAppleChapter6_568e4e2f:
 # ba_chp6:1015
 translate es badAppleChapter6_53b00a67:
 
-    "Pero, a diferencia de otras veces, cuando rompía a llorar al revivir alguna parte de su pasado, ahora parece más serena. Debió de costarle mucho abrirse sobre la pérdida de su mejor amiga y toda una vida de acoso."
+    "Pero, a diferencia de otras veces, cuando rompía a llorar al revivir alguna parte de su pasado, ahora parece más serena. Debió de costarle mucho sincerarse sobre la pérdida de su mejor amiga y toda una vida de acoso."
 
 # ba_chp6:1017
 translate es badAppleChapter6_7f3c48ac:
@@ -1427,7 +1427,7 @@ translate es badAppleChapter6_a08e2114:
 # ba_chp6:1077
 translate es badAppleChapter6_bc251fb6:
 
-    "Mi ignorancia le pone a Stella una cara algo molesta, y suelta un suspiro. Se lo está tomando bastante en serio…"
+    "Ante mi ignorancia, Stella pone una cara algo molesta y suelta un suspiro. Se lo está tomando bastante en serio…"
 
 # ba_chp6:1079
 translate es badAppleChapter6_e17005b0:
@@ -1467,12 +1467,12 @@ translate es badAppleChapter6_1923e906:
 # ba_chp6:1095
 translate es badAppleChapter6_bebe2676:
 
-    "Vuelvo a mirar a la estego soñadora y veo que su cerebro trabaja a toda máquina, analizando el significado."
+    "Vuelvo a mirar a la estego soñadora y veo que está pensando a toda máquina, analizando el significado."
 
 # ba_chp6:1099
 translate es badAppleChapter6_16abd930:
 
-    "El ceño fruncido, la mirada concentrada, el dedo frotándose la barbilla. Sí que se toma en serio esta mierda, ¿eh?"
+    "El ceño fruncido, la mirada concentrada, frotándose la barbilla con el dedo. Sí que se toma en serio esta mierda, ¿eh?"
 
 # ba_chp6:1101
 translate es badAppleChapter6_39c1f24d:
@@ -1482,7 +1482,7 @@ translate es badAppleChapter6_39c1f24d:
 # ba_chp6:1103
 translate es badAppleChapter6_e163135c:
 
-    "Va recorriendo las cartas con el dedo mientras me explica su significado y me instruye en el intrincado mundo de la astrología. No voy a mentir, esto es bastante interesante. Esos foros armenios de alfarería no tenían ni puta idea."
+    "Va recorriendo las cartas con el dedo mientras me explica su significado y me instruye en el intrincado mundo de la astrología. La verdad, esto es bastante interesante. Esos foros armenios de alfarería no tenían ni puta idea."
 
 # ba_chp6:1105
 translate es badAppleChapter6_abf8c841:
@@ -1507,7 +1507,7 @@ translate es badAppleChapter6_158e1cb0:
 # ba_chp6:1125
 translate es badAppleChapter6_37f6ec12:
 
-    "No puedo evitar sonreír, en parte por la descripción mística y tontita de la estego, pero también por sus palabras llenas de esperanza. Si alguien puede saber cosas así con solo leer cartas, es ella."
+    "Se me escapa una sonrisa, en parte por la descripción mística y tontita de la estego, pero también por sus palabras llenas de esperanza. Si alguien puede saber cosas así con solo leer cartas, es ella."
 
 # ba_chp6:1127
 translate es badAppleChapter6_994c9eeb:
@@ -1562,7 +1562,7 @@ translate es badAppleChapter6_bc80a43d:
 # ba_chp6:1177
 translate es badAppleChapter6_182216c8:
 
-    "Qu- Por Dios, ¿estoy tan paranoico que ni siquiera me oigo por encima de mis pensamientos?"
+    "Qu- Por Dios, ¿estoy tan paranoico que mis pensamientos no me dejan ni oírme?"
 
 # ba_chp6:1179
 translate es badAppleChapter6_7e8ca577:
@@ -1592,7 +1592,7 @@ translate es badAppleChapter6_ed924020:
 # ba_chp6:1209
 translate es badAppleChapter6_5931ad52:
 
-    "Stella se ríe de mi respuesta autista mientras seguimos bajando hacia el pasillo, preparándonos para la tarea más ardua por la que puede pasar un chico de mi edad."
+    "Stella se ríe de mi respuesta autista y seguimos bajando hacia el pasillo, preparándonos para la tarea más ardua a la que puede enfrentarse un chico de mi edad."
 
 # ba_chp6:1211
 translate es badAppleChapter6_5fc2eef3:
@@ -1637,7 +1637,7 @@ translate es badAppleChapter6_8bcc1f27:
 # ba_chp6:1270
 translate es badAppleChapter6_fac26a27:
 
-    extend " aquí por si quieres- ¡OOF!"
+    extend " aquí por si quieres- ¡UF!"
 
 # ba_chp6:1272
 translate es badAppleChapter6_2d8ef41e:
@@ -1702,7 +1702,7 @@ translate es badAppleChapter6_4e85c344:
 # ba_chp6:1309
 translate es badAppleChapter6_84a72607:
 
-    "Todo queda al descubierto ante mis ojos. Están con ella en las buenas y en las malas. Siempre intentan que se sienta segura y protegida cuando se derrumba. Y aun cuando la relación se pone tensa, solo la miran con amor."
+    "Lo veo todo con claridad. Están con ella en las buenas y en las malas. Siempre intentan que se sienta segura y protegida cuando se derrumba. Y aun cuando la relación se pone tensa, solo la miran con amor."
 
 # ba_chp6:1311
 translate es badAppleChapter6_c8813412:
@@ -1752,7 +1752,7 @@ translate es badAppleChapter6_2f064b9a:
 # ba_chp6:1347
 translate es badAppleChapter6_b4914ad9:
 
-    "Me encojo por reflejo, preparándome para que sus garras me atraviesen la piel… hasta que recuerdo que los estegosaurios no tienen garras. Abro los ojos y veo la mano del padre de Stella suspendida sobre mi hombro; mi repentino miedo le pone cara de preocupación."
+    "Me encojo por reflejo, preparándome para que sus garras me atraviesen la piel… hasta que recuerdo que los estegosaurios no tienen garras. Abro los ojos y veo la mano del padre de Stella suspendida sobre mi hombro; mi miedo repentino lo deja preocupado."
 
 # ba_chp6:1349
 translate es badAppleChapter6_0ae90f5e:
@@ -1782,7 +1782,7 @@ translate es badAppleChapter6_087b8d86:
 # ba_chp6:1363
 translate es badAppleChapter6_7eed31bd:
 
-    "El Sr. Baudelaire se pone a acariciar a la emocionada Ghibli sin dejar de mirarme, pasándole la mano por las orejas a la feliz samoyedo."
+    "El Sr. Baudelaire se pone a acariciar a Ghibli, toda emocionada, sin dejar de mirarme, pasándole la mano por las orejas a la feliz samoyedo."
 
 # ba_chp6:1365
 translate es badAppleChapter6_a4c31c55:
@@ -1797,7 +1797,7 @@ translate es badAppleChapter6_e9cca10e:
 # ba_chp6:1371
 translate es badAppleChapter6_d41ed93a:
 
-    A "Oh, no quisiera molestarlos. No han sido más que amables conmigo."
+    A "Oh, no quisiera molestarlos. Ya han sido muy amables conmigo."
 
 # ba_chp6:1373
 translate es badAppleChapter6_d38b2ca6:
@@ -1862,12 +1862,12 @@ translate es badAppleChapter6_a0e5ee6d:
 # ba_chp6:1439
 translate es badAppleChapter6_beb9cb33:
 
-    "Mientras esperábamos la comida, empezaron a preguntarme por mi vida, qué estoy haciendo ahora y qué planes tengo ahora que terminé el instituto."
+    "Mientras esperábamos la comida, empezaron a preguntarme por mi vida, a qué me dedico y qué planes tengo ahora que terminé el instituto."
 
 # ba_chp6:1449
 translate es badAppleChapter6_ae65d744:
 
-    "No es un tema del que quiera hablar, porque no me imagino qué pensarían de mí si supieran que básicamente soy un parásito que vive de la ayuda del gobierno y se pudre en un apartamento de mierda lleno de cucarachas."
+    "No es un tema del que quiera hablar, porque no me imagino qué pensarían de mí si supieran que prácticamente soy un parásito que vive de la ayuda del gobierno y se pudre en un apartamento de mierda lleno de cucarachas."
 
 # ba_chp6:1459
 translate es badAppleChapter6_775250af:
@@ -1877,7 +1877,7 @@ translate es badAppleChapter6_775250af:
 # ba_chp6:1469
 translate es badAppleChapter6_a2961fa0:
 
-    "Les conté prácticamente todo, igual que a Stella. No quería pasarme de la raya, pero ella tenía razón: me dieron palabras de consuelo. Parecían entender por lo que pasaba, sobre todo porque ese día casi me matan."
+    "Les conté prácticamente todo, igual que a Stella. No quería pasarme de la raya, pero ella tenía razón: tuvieron palabras de consuelo para mí. Parecían entender por lo que estaba pasando, sobre todo porque ese día casi me matan."
 
 # ba_chp6:1471
 translate es badAppleChapter6_ea65f72b:
@@ -1997,7 +1997,7 @@ translate es badAppleChapter6_9407dd1f:
 # ba_chp6:1591
 translate es badAppleChapter6_24459c08:
 
-    "Cuando empezó a oscurecer, el padre de Stella me preguntó si necesitaba que me llevara a casa. Una parte de mí teme que sea una trampa para quedarse a solas conmigo y reventarme los sesos con un palo de golf o algo así cuando nadie esté mirando."
+    "Cuando empezó a oscurecer, el padre de Stella me preguntó si necesitaba que me llevara a casa. Me da un poco de miedo que sea una trampa para quedarse a solas conmigo y reventarme los sesos con un palo de golf o algo así cuando nadie esté mirando."
 
 # ba_chp6:1593
 translate es badAppleChapter6_1d6bbb56:
@@ -2057,7 +2057,7 @@ translate es badAppleChapter6_b1e56a17:
 # ba_chp6:1641
 translate es badAppleChapter6_71110d63:
 
-    A "Por desgracia, no lo he vuelto a retomar… Después de todo lo que pasó, me cuesta concentrarme en las cosas que me hacen feliz."
+    A "Por desgracia, no lo he retomado… Después de todo lo que pasó, me cuesta concentrarme en las cosas que me hacen feliz."
 
 # ba_chp6:1645
 translate es badAppleChapter6_e4f26bb8:
@@ -2092,7 +2092,7 @@ translate es badAppleChapter6_c0899694:
 # ba_chp6:1665
 translate es badAppleChapter6_13ac426e:
 
-    StDad "¡Sin mencionar que puedes jugar con unos juguetes bastante buenos!"
+    StDad "¡Y eso sin contar que puedes jugar con unos juguetes bastante buenos!"
 
 # ba_chp6:1667
 translate es badAppleChapter6_a4f59129:
@@ -2107,7 +2107,7 @@ translate es badAppleChapter6_fb224dcb:
 # ba_chp6:1686
 translate es badAppleChapter6_735b23ea:
 
-    "Mis ojos están completamente maravillados ante el espectáculo que tengo delante."
+    "Me quedo completamente maravillado ante el espectáculo que tengo delante."
 
 # ba_chp6:1688
 translate es badAppleChapter6_88f7c4d5:
@@ -2117,7 +2117,7 @@ translate es badAppleChapter6_88f7c4d5:
 # ba_chp6:1690
 translate es badAppleChapter6_f681c168:
 
-    "Las pantallas están debajo de un montón de interfaces de audio y consolas de control que mi limitado conocimiento de toda esa mierda del audio no alcanza a entender."
+    "Las pantallas están debajo de un montón de interfaces de audio y consolas de control que, con lo poco que sé de toda esa mierda del audio, no alcanzo a entender."
 
 # ba_chp6:1692
 translate es badAppleChapter6_c62e28fb:
@@ -2227,7 +2227,7 @@ translate es badAppleChapter6_8fa3b380:
 # ba_chp6:1762
 translate es badAppleChapter6_c91d8955:
 
-    "Subimos los dos la escalera; el Sr. Baudelaire me deja ir primero gracias a mi privilegio de lisiado. Igual que antes, subir la escalera es como jugar a la rayuela en su versión más peligrosa del mundo, pero caerme es lo que menos me preocupa ahora."
+    "Subimos los dos la escalera; el Sr. Baudelaire me deja ir primero gracias a mi privilegio de lisiado. Igual que antes, subir la escalera es como jugar a la rayuela más peligrosa del mundo, pero caerme es lo que menos me preocupa ahora."
 
 # ba_chp6:1786
 translate es badAppleChapter6_f3ce792f:
@@ -2257,7 +2257,7 @@ translate es badAppleChapter6_001b0c1a:
 # ba_chp6:1800
 translate es badAppleChapter6_8eeffd0b:
 
-    "Las palabras salen de su boca, pero esto es exactamente lo que yo debería decirle a ella. No puedo evitar sonreír."
+    "Lo dice ella, pero es exactamente lo que yo debería decirle. Se me escapa una sonrisa."
 
 # ba_chp6:1805
 translate es badAppleChapter6_1a150f78:
@@ -2342,7 +2342,7 @@ translate es badAppleChapter6_bd05f1cb:
 # ba_chp6:1878
 translate es badAppleChapter6_f5d05903:
 
-    "Hasta ahora el viaje ha sido bastante silencioso, salvo por un poco de charla trivial: preguntas típicas como '¿algún plan para cuando llegues a casa?' o comentarios sobre los edificios o los letreros."
+    "Hasta ahora el viaje ha sido bastante silencioso, salvo por un poco de charla de cortesía: preguntas típicas como '¿algún plan para cuando llegues a casa?' o comentarios sobre los edificios o los letreros."
 
 # ba_chp6:1880
 translate es badAppleChapter6_bd15b704:
@@ -2362,7 +2362,7 @@ translate es badAppleChapter6_6c14f19f:
 # ba_chp6:1886
 translate es badAppleChapter6_51c62f3b:
 
-    "Esperar mi muerte inminente me manda escalofríos por todo el cuerpo-"
+    "Esperar mi muerte inminente me da escalofríos por todo el cuerpo-"
 
 # ba_chp6:1888
 translate es badAppleChapter6_8e320f65:
@@ -2387,7 +2387,7 @@ translate es badAppleChapter6_309227e0:
 # ba_chp6:1896
 translate es badAppleChapter6_cabe0413:
 
-    "Pero, al mismo tiempo, con todo lo que pasó estas últimas semanas, sobre todo hoy, encontré una parte de mí que creía que ya no existía. Un pedazo de mí que daba por muerto hace mucho, y lo mucho que intenté enterrar lo poco que quedaba de él."
+    "Pero, al mismo tiempo, con todo lo que pasó estas últimas semanas, sobre todo hoy, encontré una parte de mí que creía que ya no existía. Un pedazo de mí que daba por muerto hace mucho, y lo poco que quedaba de él intenté enterrarlo."
 
 # ba_chp6:1898
 translate es badAppleChapter6_4a6ff7d2:
@@ -2442,7 +2442,7 @@ translate es badAppleChapter6_522d0207:
 # ba_chp6:1930
 translate es badAppleChapter6_c02b48aa:
 
-    "Me tiembla la voz cuando la última palabra sale de mis labios."
+    "Me tiembla la voz al decir la última palabra."
 
 # ba_chp6:1932
 translate es badAppleChapter6_5ef6dfdc:
@@ -2517,7 +2517,7 @@ translate es badAppleChapter6_38037858:
 # ba_chp6:1964
 translate es badAppleChapter6_3cd39f66:
 
-    "Mi pregunta le pone una cara de auténtica confusión."
+    "Pone cara de auténtica confusión ante mi pregunta."
 
 # ba_chp6:1968
 translate es badAppleChapter6_44178357:
@@ -2527,7 +2527,7 @@ translate es badAppleChapter6_44178357:
 # ba_chp6:1972
 translate es badAppleChapter6_2573a84d:
 
-    "Pero… ¿¿no se supone que debería querer partirme la cara, sobre todo porque me encontró en la cama con su hija?? Hasta está siendo… ¿comprensivo?"
+    "Pero… ¿¿no se supone que quiere partirme la cara, sobre todo porque me encontró en la cama con su hija?? Hasta está siendo… ¿comprensivo?"
 
 # ba_chp6:1976
 translate es badAppleChapter6_aa00a320:
@@ -2572,7 +2572,7 @@ translate es badAppleChapter6_69d974cf:
 # ba_chp6:1996
 translate es badAppleChapter6_8b3fa27d:
 
-    "Sin mencionar que ya lo viví en carne propia…"
+    "Y eso sin contar que ya lo viví en carne propia…"
 
 # ba_chp6:1998
 translate es badAppleChapter6_79f4b037:
@@ -2742,7 +2742,7 @@ translate es badAppleChapter6_b4829d62:
 # ba_chp6:2079
 translate es badAppleChapter6_472ca718:
 
-    "Cuando su carro desaparece de mi vista, solo entonces mi cerebro asimila del todo lo que pasó hoy… Y aunque el instinto me dice que entre, solo puedo quedarme parado en la acera mientras empiezo a procesar todo lo que pasó hoy…"
+    "Cuando su carro desaparece de mi vista, solo entonces asimilo del todo lo que pasó hoy… Y aunque el instinto me dice que entre, solo puedo quedarme parado en la acera mientras empiezo a procesar todo lo que pasó hoy…"
 
 # ba_chp6:2081
 translate es badAppleChapter6_2e721a2e:
@@ -2777,17 +2777,17 @@ translate es badAppleChapter6_7c56f27a:
 # ba_chp6:2102
 translate es badAppleChapter6_a107f924:
 
-    "Me abrí con ella sobre el puto desastre que soy, sobre cómo soy básicamente un esquizo que se odia y se atiborra de pastillas. Aun así, no me miró con el asco que merecía ni me echó de su cuarto. Ella…"
+    "Me sinceré con ella sobre el puto desastre que soy: prácticamente un esquizo que se odia y se atiborra de pastillas. Aun así, no me miró con el asco que merecía ni me echó de su cuarto. Ella…"
 
 # ba_chp6:2104
 translate es badAppleChapter6_6146654f:
 
-    "Me dijo… que me amaba. Y yo le dije que yo también la amo…"
+    "Me dijo… que me amaba. Y le dije que yo también la amo…"
 
 # ba_chp6:2106
 translate es badAppleChapter6_bc391730:
 
-    "Estoy lleno hasta el tope de arrepentimientos, pero decirle a Stella lo que siento por ella no es uno de ellos. Aun así, mi mente no para de darle vueltas a todo lo que pude haber dicho mal."
+    "Me arrepiento de un montón de cosas, pero decirle a Stella lo que siento por ella no es una de ellas. Aun así, no paro de darle vueltas a todo lo que pude haber dicho mal."
 
 # ba_chp6:2108
 translate es badAppleChapter6_ebaa7f55:
@@ -2807,7 +2807,7 @@ translate es badAppleChapter6_10e20cfa:
 # ba_chp6:2114
 translate es badAppleChapter6_cedb1cc3:
 
-    "Sin mencionar que conocí a sus padres. Uno de ellos me encontró en la cama con su hija. Y aun así, ninguno de los dos me odia; al contrario, ¿me tratan con amabilidad?"
+    "Y eso sin contar que conocí a sus padres. Uno de ellos me encontró en la cama con su hija. Y aun así, ninguno de los dos me odia; al contrario, ¿me tratan con amabilidad?"
 
 # ba_chp6:2116
 translate es badAppleChapter6_02c88b26:
@@ -2817,7 +2817,7 @@ translate es badAppleChapter6_02c88b26:
 # ba_chp6:2118
 translate es badAppleChapter6_9b78be93:
 
-    "Intento distraerme buscando el teléfono, que está justo en mi bolsillo. Ni siquiera me molesté en dejarlo en algún lado al llegar a casa."
+    "Intento distraerme buscando el teléfono, que tengo justo en el bolsillo. Ni siquiera me molesté en dejarlo en algún lado al llegar a casa."
 
 # ba_chp6:2120
 translate es badAppleChapter6_94e00566:
@@ -2832,7 +2832,7 @@ translate es badAppleChapter6_c842f2e1:
 # ba_chp6:2135
 translate es badAppleChapter6_9948d783:
 
-    "Uggghhhh… ¿Qué carajo? ¿En serio? Son…. supongo que las 11 PM, pero como tengo el teléfono muerto, no sé…"
+    "Aggghhhh… ¿Qué carajo? ¿En serio? Son…. supongo que las once de la noche, pero como tengo el teléfono muerto, no sé…"
 
 # ba_chp6:2137
 translate es badAppleChapter6_2a40fc11:
@@ -2912,7 +2912,7 @@ translate es badAppleChapter6_a3784cfd:
 # ba_chp6:2188
 translate es badAppleChapter6_aeae45ff:
 
-    "Intento ignorar cada instinto que me dice que no abra la puerta mientras llevo la mano al cerrojo y lo abro; el mecanismo hace clic."
+    "Intento ignorar todos mis instintos, que me dicen que no abra la puerta, mientras llevo la mano al cerrojo y lo abro; el mecanismo hace clic."
 
 # ba_chp6:2190
 translate es badAppleChapter6_8e8d0e7b:

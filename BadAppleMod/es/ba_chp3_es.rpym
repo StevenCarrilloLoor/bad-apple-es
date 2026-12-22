@@ -1,5 +1,5 @@
 # Bad Apple - traduccion al espanol latinoamericano (ba_chp3)
-# Version del parche: 1.0 (2026-11-22)
+# Version del parche: 1.1 (2026-12-18)
 # Para: Bad Apple (Team Starlight) sobre Snoot Game Patch 14 (Ren'Py 8.3.7.25031702)
 #
 # Capa de traduccion independiente: no modifica ningun archivo del mod ni del juego.
@@ -22,12 +22,12 @@ translate es badAppleChapter3_f8cdc66c:
 # ba_chp3:7
 translate es badAppleChapter3_c61b34d2:
 
-    "Intentando ignorar un dolor de cabeza enorme que me hace sentir que el cráneo se encoge y me aplasta el cerebro, llevo un par de minutos mirando la pared... contemplando su ‘esplendor’ manchado de amarillo."
+    "Intento ignorar un dolor de cabeza enorme, como si el cráneo se me encogiera y me aplastara el cerebro. Llevo un par de minutos mirando la pared... contemplando su ‘esplendor’ manchado de amarillo."
 
 # ba_chp3:8
 translate es badAppleChapter3_c4612319:
 
-    "Aunque no puedo decir que estos tres días hayan sido más productivos o interesantes que de costumbre."
+    "Aunque estos tres días no han sido más productivos ni más interesantes que de costumbre."
 
 # ba_chp3:9
 translate es badAppleChapter3_c8bf25d4:
@@ -87,7 +87,7 @@ translate es badAppleChapter3_01bbbc36:
 # ba_chp3:27
 translate es badAppleChapter3_a4630aec:
 
-    "Fue por Rosa que me enteré de que el director Spears renunció unas dos semanas después del incidente, junto con el Sr. Fernsworth y el Sr. Tsuki."
+    "Me enteré por Rosa de que el director Spears renunció unas dos semanas después del incidente, junto con el Sr. Fernsworth y el Sr. Tsuki."
 
 # ba_chp3:28
 translate es badAppleChapter3_8f9213d0:
@@ -97,7 +97,7 @@ translate es badAppleChapter3_8f9213d0:
 # ba_chp3:29
 translate es badAppleChapter3_d5bc879e:
 
-    "Jóvenes a los que guiaban por la rutina de todos los días... Ahí un día, y desaparecidos ese mismo día..."
+    "Jóvenes a los que guiaban por la rutina de todos los días... Un día estaban ahí, y ese mismo día ya no estaban..."
 
 # ba_chp3:30
 translate es badAppleChapter3_e79be9e5:
@@ -182,7 +182,7 @@ translate es badAppleChapter3_e9e6654b:
 # ba_chp3:46
 translate es badAppleChapter3_c76b8121:
 
-    "Pero el que más me llamó la atención fue su dibujo de una mujer humana de pelo blanco muy largo, aferrándose el pecho en un mar de estrellas, con los ojos bien cerrados y las mejillas manchadas de lágrimas; aun así, la expresión pintada en su cara mostraba paz, no tristeza..."
+    "Pero el que más me llamó la atención fue su dibujo de una mujer humana de pelo blanco muy largo que se agarraba el pecho en un mar de estrellas, con los ojos bien cerrados y las mejillas manchadas de lágrimas; aun así, la expresión pintada en su cara mostraba paz, no tristeza..."
 
 # ba_chp3:48
 translate es badAppleChapter3_f7cd52a0:
@@ -217,12 +217,12 @@ translate es badAppleChapter3_9577f66d:
 # ba_chp3:55
 translate es badAppleChapter3_61ab53f0:
 
-    "Stella no me explicó qué significaban estos dibujos cuando me los mandó; solo me pidió mi opinión, y viendo lo sensible que estaba cuando la vi hace un par de días, no me sentí cómodo preguntándole qué representaban de verdad."
+    "Stella no me explicó qué significaban estos dibujos cuando me los mandó; solo me pidió mi opinión, y como estaba tan sensible cuando la vi hace un par de días, no me sentí cómodo preguntándole qué representaban de verdad."
 
 # ba_chp3:56
 translate es badAppleChapter3_bc549fbb:
 
-    "Ya le preguntaré después. Rosa sí dijo que quería invitarnos a cenar hoy."
+    "Ya le preguntaré después: Rosa dijo que hoy quería invitarnos a cenar."
 
 # ba_chp3:57
 translate es badAppleChapter3_5532af63:
@@ -252,7 +252,7 @@ translate es badAppleChapter3_1230af46:
 # ba_chp3:68
 translate es badAppleChapter3_0c8d84a5:
 
-    "Los golpes repentinos y rítmicos que salen de la puerta me hacen saltar un poco."
+    "De repente, unos golpes rítmicos en la puerta me hacen saltar un poco."
 
 # ba_chp3:69
 translate es badAppleChapter3_2fc30b2b:
@@ -272,12 +272,12 @@ translate es badAppleChapter3_e5e145d9:
 # ba_chp3:73
 translate es badAppleChapter3_9b4b3678:
 
-    "Por primera vez en mucho tiempo, limpié un poco. Mi apartamento sigue viéndose como la mierda, pero al menos ya no voy a tropezarme con toda la basura."
+    "Por primera vez en mucho tiempo, limpié un poco. Mi apartamento sigue hecho una mierda, pero al menos ya no voy a tropezarme con toda la basura."
 
 # ba_chp3:74
 translate es badAppleChapter3_f892bc29:
 
-    "El desorden que queda ahora está relegado a la cómoda y a la encimera."
+    "El desorden que queda ahora se limita a la cómoda y a la encimera."
 
 # ba_chp3:79
 translate es badAppleChapter3_a1b7889e:
@@ -392,7 +392,7 @@ translate es badAppleChapter3_8911be5d:
 # ba_chp3:151
 translate es badAppleChapter3_7ca09497:
 
-    "No puedo evitar sentir que a mí también se me forma una sonrisa en los labios."
+    "Sin poder evitarlo, a mí también se me forma una sonrisa en los labios."
 
 # ba_chp3:152
 translate es badAppleChapter3_f79a6ad7:
@@ -402,7 +402,7 @@ translate es badAppleChapter3_f79a6ad7:
 # ba_chp3:153
 translate es badAppleChapter3_44db24b1:
 
-    "Nadie había sido tan amable conmigo en lo que parecen años."
+    "Hacía años, o eso parece, que nadie era tan amable conmigo."
 
 # ba_chp3:154
 translate es badAppleChapter3_36a43c25:
@@ -447,7 +447,7 @@ translate es badAppleChapter3_3a1fb383:
 # ba_chp3:171
 translate es badAppleChapter3_bbec41f6:
 
-    Ro "Está feliz de verte, pero tienes que recordar cómo está ahora."
+    Ro "Está feliz de verte, pero acuérdate de cómo está ahora."
 
 # ba_chp3:173
 translate es badAppleChapter3_7293d592:
@@ -462,7 +462,7 @@ translate es badAppleChapter3_51e23a67:
 # ba_chp3:175
 translate es badAppleChapter3_cba94a72:
 
-    "Tiene sentido que le resulte más fácil conversar por mensajes que en persona, sobre todo con todo lo que le ha pasado."
+    "Tiene sentido que le resulte más fácil conversar por mensajes que en persona, y más con todo lo que le ha pasado."
 
 # ba_chp3:183
 translate es badAppleChapter3_b88d43a2:
@@ -497,7 +497,7 @@ translate es badAppleChapter3_e570666c:
 # ba_chp3:219
 translate es badAppleChapter3_a76a389a:
 
-    "Stella grita ante el toque repentino de Rosa, sin levantarse del suelo, hiperventilando."
+    "Stella pega un grito cuando Rosa la toca de repente; sigue sentada en el suelo, hiperventilando."
 
 # ba_chp3:220
 translate es badAppleChapter3_bca42fd8:
@@ -582,7 +582,7 @@ translate es badAppleChapter3_a3dcb4fd:
 # ba_chp3:255
 translate es badAppleChapter3_75204187:
 
-    "Pasaron unos quince minutos desde que salimos de Skin Row, y el viaje se sintió... agradable."
+    "Pasaron unos quince minutos desde que salimos de Skin Row, y el viaje fue... agradable."
 
 # ba_chp3:256
 translate es badAppleChapter3_f4d472c0:
@@ -592,7 +592,7 @@ translate es badAppleChapter3_f4d472c0:
 # ba_chp3:257
 translate es badAppleChapter3_5e300ce0:
 
-    "Es cierto que siempre preferí el asiento de atrás, sobre todo en los viajes largos con mis padres cuando era niño. Pero en ese entonces no tenía que acomodar mi pierna destrozada para no lastimarla."
+    "Es cierto que siempre preferí el asiento de atrás, sobre todo en los viajes largos con mis padres cuando era niño. Pero en ese entonces no tenía que acomodar la pierna destrozada para no lastimarla."
 
 # ba_chp3:258
 translate es badAppleChapter3_0896c015:
@@ -602,7 +602,7 @@ translate es badAppleChapter3_0896c015:
 # ba_chp3:259
 translate es badAppleChapter3_2fac845a:
 
-    "Con la férula, sin duda, es más cómoda y manejable."
+    "La férula, sin duda, lo hace más cómodo y llevadero."
 
 # ba_chp3:260
 translate es badAppleChapter3_95c9c4fa:
@@ -617,7 +617,7 @@ translate es badAppleChapter3_e20028cf:
 # ba_chp3:272
 translate es badAppleChapter3_e7ce2b54:
 
-    "Fue refrescante enterarme de qué han estado haciendo estas dos desde que salimos de la escuela."
+    "Me hizo bien enterarme de qué han estado haciendo estas dos desde que salimos de la escuela."
 
 # ba_chp3:273
 translate es badAppleChapter3_22124d53:
@@ -632,7 +632,7 @@ translate es badAppleChapter3_31d9b596:
 # ba_chp3:276
 translate es badAppleChapter3_92ba8c74:
 
-    Ro "¡Mierda, te lo digo, el director Roberts va a acabar conmigo! ¡Siempre hay algo que nunca está lo bastante bien!"
+    Ro "¡Mierda, te lo digo, el director Roberts va a acabar conmigo! ¡Nunca nada le parece suficiente!"
 
 # ba_chp3:277
 translate es badAppleChapter3_d629caed:
@@ -647,7 +647,7 @@ translate es badAppleChapter3_73b41ecb:
 # ba_chp3:280
 translate es badAppleChapter3_74f86349:
 
-    "Carajo... Este nuevo director suena a un hueso duro de roer."
+    "Carajo... Este director nuevo parece un tipo bien duro."
 
 # ba_chp3:281
 translate es badAppleChapter3_bac95e1f:
@@ -657,7 +657,7 @@ translate es badAppleChapter3_bac95e1f:
 # ba_chp3:282
 translate es badAppleChapter3_fb65b1c9:
 
-    "Desde la ventana del copiloto, Stella mira los alrededores antes de voltearse hacia la conductora."
+    "Stella mira el paisaje por la ventana del copiloto y luego se voltea hacia la conductora."
 
 # ba_chp3:284
 translate es badAppleChapter3_bdf1dbbc:
@@ -682,7 +682,7 @@ translate es badAppleChapter3_091b3641:
 # ba_chp3:294
 translate es badAppleChapter3_716ee352:
 
-    "Siento que el corazón se me hunde un poquito con esas palabras."
+    "Al oír eso, se me encoge un poco el corazón."
 
 # ba_chp3:295
 translate es badAppleChapter3_f7b366bb:
@@ -737,7 +737,7 @@ translate es badAppleChapter3_54cb20f5:
 # ba_chp3:332
 translate es badAppleChapter3_d6586a68:
 
-    "Un vistazo rápido al frente muestra que casi todos los lugares de estacionamiento cercanos ya están ocupados por otros carros."
+    "Con un vistazo rápido al frente veo que casi todos los lugares de estacionamiento cercanos ya están ocupados por otros carros."
 
 # ba_chp3:333
 translate es badAppleChapter3_682b4952:
@@ -757,7 +757,7 @@ translate es badAppleChapter3_9345913c:
 # ba_chp3:336
 translate es badAppleChapter3_272c90e4:
 
-    "Intento esconder la culpa y la vergüenza que me burbujean por dentro con una respuesta despreocupada."
+    "Con una respuesta despreocupada, intento esconder la culpa y la vergüenza que me hierven por dentro."
 
 # ba_chp3:337
 translate es badAppleChapter3_a4ba04de:
@@ -767,7 +767,7 @@ translate es badAppleChapter3_a4ba04de:
 # ba_chp3:338
 translate es badAppleChapter3_24e7b3ef:
 
-    "Mi atención se dirige a la estego tartamuda del asiento del copiloto, visiblemente incómoda, con los ojos clavados en el tablero."
+    "Me fijo en la estego tartamuda del asiento del copiloto, visiblemente incómoda, con los ojos clavados en el tablero."
 
 # ba_chp3:339
 translate es badAppleChapter3_b1cc3e96:
@@ -852,7 +852,7 @@ translate es badAppleChapter3_483213e4:
 # ba_chp3:380
 translate es badAppleChapter3_42aad475:
 
-    "Me volteo y la veo quedándose atrás, callada como un ratón y con las dos manos en los bolsillos."
+    "Me volteo y veo que se queda atrás, callada como un ratón y con las dos manos en los bolsillos."
 
 # ba_chp3:381
 translate es badAppleChapter3_cbb1163d:
@@ -992,7 +992,7 @@ translate es badAppleChapter3_a20cefa7_2:
 # ba_chp3:480
 translate es badAppleChapter3_2c1e74ca:
 
-    "...Bueno, tengo que admitir que huele bastante bien. Mucho mejor que el cartón para microondas que se hace pasar por pizza y del que llevo meses viviendo a medias."
+    "...Bueno, tengo que admitir que huele bastante bien. Mucho mejor que el cartón para microondas que se hace pasar por pizza y del que vivo en parte desde hace meses."
 
 # ba_chp3:497
 translate es badAppleChapter3_ee8cb8fb:
@@ -1007,7 +1007,7 @@ translate es badAppleChapter3_928a3998:
 # ba_chp3:499
 translate es badAppleChapter3_9cbc4971:
 
-    "Aunque sí parece sorprendida de ver a otro humano en esta parte de la ciudad, a juzgar por cómo de repente me mira de pies a cabeza."
+    "Eso sí, parece sorprendida de ver a otro humano en esta parte de la ciudad: de repente me mira de pies a cabeza."
 
 # ba_chp3:501
 translate es badAppleChapter3_3d049e7b:
@@ -1022,7 +1022,7 @@ translate es badAppleChapter3_346b5278:
 # ba_chp3:519
 translate es badAppleChapter3_479058f9:
 
-    "Mientras caminamos hacia la mesa, algunos clientes me echan miradas cuando paso junto a ellos, con expresiones que van de la curiosidad a la confusión."
+    "De camino a la mesa, algunos clientes me miran al pasar, con expresiones que van de la curiosidad a la confusión."
 
 # ba_chp3:520
 translate es badAppleChapter3_c73506dd:
@@ -1052,7 +1052,7 @@ translate es badAppleChapter3_ee6561b0:
 # ba_chp3:556
 translate es badAppleChapter3_b1f7e82e:
 
-    "No puedo evitar notar que a Stella le cuesta hablar."
+    "Noto que a Stella le cuesta hablar."
 
 # ba_chp3:557
 translate es badAppleChapter3_de046f1f:
@@ -1082,7 +1082,7 @@ translate es badAppleChapter3_af5602bb:
 # ba_chp3:587
 translate es badAppleChapter3_b94227b5:
 
-    "Qué curioso, siempre la vi como una chica de limonada."
+    "Qué curioso, siempre me pareció de las que toman limonada."
 
 # ba_chp3:588
 translate es badAppleChapter3_8caeedd1:
@@ -1112,7 +1112,7 @@ translate es badAppleChapter3_836c6171:
 # ba_chp3:597
 translate es badAppleChapter3_e0330e1c:
 
-    Waitress "¿Le parece que este es el tipo de lugar que sirve batidos?"
+    Waitress "¿Le parece que este es un lugar donde se sirvan batidos?"
 
 # ba_chp3:600
 translate es badAppleChapter3_a2d49669:
@@ -1167,7 +1167,7 @@ translate es badAppleChapter3_5611675e:
 # ba_chp3:630
 translate es badAppleChapter3_90699513:
 
-    "Pero lo que sea que le conteste queda ahogado por las voces de todo el restaurante."
+    "Pero las voces de todo el restaurante ahogan lo que le contesta."
 
 # ba_chp3:631
 translate es badAppleChapter3_dd147199:
@@ -1177,7 +1177,7 @@ translate es badAppleChapter3_dd147199:
 # ba_chp3:632
 translate es badAppleChapter3_18fa8f35:
 
-    unknown "Ya veremos, Jessica. Si nos da tiempo de parar de camino a casa, lo vamos a ver."
+    unknown "Ya veremos, Jessica. Si nos da tiempo de parar de camino a casa, le echamos un vistazo."
 
 # ba_chp3:633
 translate es badAppleChapter3_6131c74c:
@@ -1222,7 +1222,7 @@ translate es badAppleChapter3_9cd64f6f:
 # ba_chp3:648
 translate es badAppleChapter3_b60f5757:
 
-    "Quiero mirar por todo el salón, pero me doy cuenta de que no tengo fuerzas para hacerlo."
+    "Quiero mirar por todo el salón, pero no tengo fuerzas."
 
 # ba_chp3:649
 translate es badAppleChapter3_98b85eea:
@@ -1237,7 +1237,7 @@ translate es badAppleChapter3_64ed08f2:
 # ba_chp3:659
 translate es badAppleChapter3_47301f66:
 
-    unParam "-fue para meterte en mis pantalones la última noche que pasamos juntos?" (who_color="#B4D4CE", who_outline=[(gui.name_text_thickness,"#0F3930")])
+    unParam "-fue para acostarte conmigo la última noche que pasamos juntos?" (who_color="#B4D4CE", who_outline=[(gui.name_text_thickness,"#0F3930")])
 
 # ba_chp3:675
 translate es badAppleChapter3_e1ddde51:
@@ -1262,7 +1262,7 @@ translate es badAppleChapter3_091280c9:
 # ba_chp3:693
 translate es badAppleChapter3_a16acd23:
 
-    "La voz cercana me saca de mi estupor, y veo que Stella y Rosa me miran, esperando algo."
+    "Una voz a mi lado me saca del estupor, y veo que Stella y Rosa me miran como esperando algo."
 
 # ba_chp3:694
 translate es badAppleChapter3_3245570a:
@@ -1287,7 +1287,7 @@ translate es badAppleChapter3_a0d5b549:
 # ba_chp3:699
 translate es badAppleChapter3_8859b240:
 
-    "Todavía alcanzo a oír, débil, la voz de Fang viniendo de algún lugar del restaurante..."
+    "Todavía alcanzo a oír, débil, la voz de Fang desde algún lugar del restaurante..."
 
 # ba_chp3:700
 translate es badAppleChapter3_a20cefa7_3:
@@ -1317,7 +1317,7 @@ translate es badAppleChapter3_75310ec7:
 # ba_chp3:717
 translate es badAppleChapter3_aa5097c5:
 
-    "Stella, en cambio, se fue directo al postre y se pidió un tiramisú, que apenas ha tocado; aunque ha estado callada toda la noche."
+    "Stella, en cambio, se fue directo al postre y se pidió un tiramisú, que apenas ha tocado, y eso que ha estado callada toda la noche."
 
 # ba_chp3:718
 translate es badAppleChapter3_9063d38f:
@@ -1347,7 +1347,7 @@ translate es badAppleChapter3_5a88b77f:
 # ba_chp3:723
 translate es badAppleChapter3_3debf9c4:
 
-    A "Aparte de ustedes dos, no podría decir que sí."
+    A "Aparte de ustedes dos, la verdad es que no."
 
 # ba_chp3:724
 translate es badAppleChapter3_3fd50517:
@@ -1392,7 +1392,7 @@ translate es badAppleChapter3_28144418:
 # ba_chp3:736
 translate es badAppleChapter3_eb61ca64:
 
-    A "Nunca... nos llevamos muy bien, para empezar, Rosa."
+    A "Nosotros... ya de por sí no nos llevábamos muy bien, Rosa."
 
 # ba_chp3:737
 translate es badAppleChapter3_35bb07f9:
@@ -1417,7 +1417,7 @@ translate es badAppleChapter3_cab7cd5d:
 # ba_chp3:745
 translate es badAppleChapter3_7c2dfd24:
 
-    "Rosa baja un poco la mirada, con un ceño compasivo que se le va formando en la cara, claramente afectada por lo que acabo de soltar."
+    "Rosa baja un poco la mirada y pone cara de pena, claramente afectada por lo que acabo de soltar."
 
 # ba_chp3:746
 translate es badAppleChapter3_3beff28c:
@@ -1532,7 +1532,7 @@ translate es badAppleChapter3_eb2c4662:
 # ba_chp3:787
 translate es badAppleChapter3_420d0be8:
 
-    "...Hasta que oigo otras voces que no suenan como si fueran parte del ambiente del restaurante..."
+    "...Hasta que oigo otras voces que no parecen formar parte del ambiente del restaurante..."
 
 # ba_chp3:809
 translate es badAppleChapter3_49627c91:
@@ -1567,12 +1567,12 @@ translate es badAppleChapter3_a20cefa7_6:
 # ba_chp3:856
 translate es badAppleChapter3_70ebaacc:
 
-    "Siento que la cabeza se me bambolea de un lado a otro mientras lucho por mantener el equilibrio al pasar junto a varios comensales y mesas."
+    "Siento que la cabeza se me bambolea de un lado a otro, y me cuesta mantener el equilibrio al pasar entre comensales y mesas."
 
 # ba_chp3:857
 translate es badAppleChapter3_154ac531:
 
-    "Distingo el letrero del baño en la esquina del restaurante, me apresuro a trompicones hasta el baño de hombres y empujo la puerta."
+    "Distingo el letrero del baño en la esquina del restaurante; voy rápido, a trompicones, hasta el de hombres y empujo la puerta."
 
 # ba_chp3:859
 translate es badAppleChapter3_752e7b16:
@@ -1582,7 +1582,7 @@ translate es badAppleChapter3_752e7b16:
 # ba_chp3:866
 translate es badAppleChapter3_42619571:
 
-    "Abro la llave con una mano mientras la uso también para sostenerme, agarro un puñado de agua y me la echo en la cara."
+    "Abro la llave con la misma mano con la que me sostengo, agarro un puñado de agua y me la echo en la cara."
 
 # ba_chp3:870
 translate es badAppleChapter3_2f064b9a:
@@ -1602,7 +1602,7 @@ translate es badAppleChapter3_a20cefa7_7:
 # ba_chp3:873
 translate es badAppleChapter3_1043833d:
 
-    "Aun así, el agua helada que me salpica la cara me ayuda a salir de la mierda que sea que mi cerebro me estaba haciendo pasar."
+    "Aun así, el agua helada que me salpica la cara me ayuda a salir de la mierda que mi cerebro me estaba haciendo pasar."
 
 # ba_chp3:874
 translate es badAppleChapter3_a20cefa7_8:
@@ -1647,7 +1647,7 @@ translate es badAppleChapter3_a1036e09:
 # ba_chp3:886
 translate es badAppleChapter3_124ef374:
 
-    "Antes de llegar a los dos números siguientes, mis ojos notan las figuras que están detrás de mí, y el corazón se me cae a los pies."
+    "Antes de llegar a los dos números siguientes, veo las figuras que tengo detrás, y el corazón se me cae a los pies."
 
 # ba_chp3:887
 translate es badAppleChapter3_7898cc5f:
@@ -1657,7 +1657,7 @@ translate es badAppleChapter3_7898cc5f:
 # ba_chp3:888
 translate es badAppleChapter3_e3228dbc:
 
-    "A diferencia de la mirada llena de odio que me persiguió en sueños hace un par de noches, sus miradas se sienten frías como el hielo, pero a pesar de su presencia de pesadilla, sus caras cuentan otra historia."
+    "A diferencia de la mirada llena de odio que me persiguió en sueños hace un par de noches, sus miradas son frías como el hielo; pero, pese a su aspecto de pesadilla, sus caras cuentan otra historia."
 
 # ba_chp3:889
 translate es badAppleChapter3_726cb804:
@@ -1732,7 +1732,7 @@ translate es badAppleChapter3_ba1a7a73:
 # ba_chp3:936
 translate es badAppleChapter3_99cf7b05:
 
-    "Tan rápido como puedo, paso junto a la sombra de mi antigua némesis, pero no sin alcanzar a ver cómo su sorpresa se vuelve rabia mientras murmura algo para sí."
+    "Paso tan rápido como puedo junto a la sombra de mi antigua némesis, y alcanzo a ver cómo su sorpresa se vuelve rabia mientras murmura algo para sí."
 
 # ba_chp3:938
 translate es badAppleChapter3_a78d3fc2:
@@ -1787,7 +1787,7 @@ translate es badAppleChapter3_73098b7c:
 # ba_chp3:955
 translate es badAppleChapter3_2877ecc9:
 
-    "Salgo directo por la entrada mientras el viento fresco me golpea la cara, una sensación que se intensifica por el agua fría que me eché hace un momento."
+    "Salgo directo por la entrada y el viento fresco me golpea la cara, más frío todavía por el agua que me eché hace un momento."
 
 # ba_chp3:963
 translate es badAppleChapter3_ed709353:
@@ -1817,7 +1817,7 @@ translate es badAppleChapter3_352f7ce1:
 # ba_chp3:982
 translate es badAppleChapter3_64798b35:
 
-    "Mierda... estas alucinaciones van de mal en peor, y si no estoy oyendo voces al azar o viendo los fantasmas de todos a los que he lastimado, estoy lidiando con estas putas pesadillas casi TODAS las noches, hasta el punto de que es insoportable."
+    "Mierda... estas alucinaciones van de mal en peor: si no estoy oyendo voces de la nada o viendo los fantasmas de todos a los que he lastimado, son estas putas pesadillas casi TODAS las noches, y ya es insoportable."
 
 # ba_chp3:983
 translate es badAppleChapter3_d53f9a5b:
@@ -1917,7 +1917,7 @@ translate es badAppleChapter3_11b2f874:
 # ba_chp3:1012
 translate es badAppleChapter3_9e741cc9:
 
-    "Está claro que lo único que le importaba era ver cómo estaba yo, y al parecer nada más."
+    "Está claro que salió a ver cómo estaba yo y, por lo visto, a nada más."
 
 # ba_chp3:1014
 translate es badAppleChapter3_f4a067af:
@@ -2017,7 +2017,7 @@ translate es badAppleChapter3_daf89bc3:
 # ba_chp3:1039
 translate es badAppleChapter3_29acd26f:
 
-    St "¡Rosa no ha sido más que buena conmigo, y debo sonar como una amiga muy malagradecida por decir todo eso!"
+    St "¡Rosa no ha sido más que buena conmigo, y al decir todo eso debo parecer una amiga malagradecida!"
 
 # ba_chp3:1041
 translate es badAppleChapter3_c9f38247:
@@ -2027,12 +2027,12 @@ translate es badAppleChapter3_c9f38247:
 # ba_chp3:1042
 translate es badAppleChapter3_4ce85cad:
 
-    "Aunque Stella me mira expectante, como si buscara consuelo en que yo la tranquilice."
+    "Aunque Stella me mira expectante, como si buscara que yo la tranquilizara."
 
 # ba_chp3:1043
 translate es badAppleChapter3_d6408ae0:
 
-    "Por lo que dijo, no parece que Stella le tenga mala voluntad a Rosa. Solo fastidio."
+    "Por lo que dijo, no parece que Stella le guarde rencor a Rosa. Solo fastidio."
 
 # ba_chp3:1044
 translate es badAppleChapter3_1da268b0:
@@ -2167,7 +2167,7 @@ translate es badAppleChapter3_e76c0b29:
 # ba_chp3:1083
 translate es badAppleChapter3_2c232c7b:
 
-    "Mis palabras hacen que Stella se vuelva hacia mí, con los ojos un poco más abiertos."
+    "Al oírme, Stella se vuelve hacia mí, con los ojos un poco más abiertos."
 
 # ba_chp3:1085
 translate es badAppleChapter3_b90580b7:
@@ -2187,7 +2187,7 @@ translate es badAppleChapter3_40bb53ed:
 # ba_chp3:1090
 translate es badAppleChapter3_6e7527df:
 
-    "La cara de Stella da un giro de 180 grados, y se ve más feliz que nunca desde que íbamos al instituto."
+    "La cara de Stella da un giro de 180 grados: no la veía tan feliz desde que íbamos al instituto."
 
 # ba_chp3:1091
 translate es badAppleChapter3_5247836a:
@@ -2202,12 +2202,12 @@ translate es badAppleChapter3_c2dee9ea:
 # ba_chp3:1099
 translate es badAppleChapter3_96e52c5d:
 
-    "Antes de que pueda abrir la boca, de repente me golpea una ráfaga de presión, y mi mente tarda un segundo en registrar que Stella me está dando un abrazo bastante apretado."
+    "Antes de que pueda abrir la boca, de repente siento una presión enorme, y tardo un segundo en darme cuenta de que Stella me está dando un abrazo bastante apretado."
 
 # ba_chp3:1100
 translate es badAppleChapter3_03ab5032:
 
-    "Sorprendido por esta reacción, lo único que puedo hacer es rodear con mis brazos, bastante torpemente, a la tímida estego."
+    "Sorprendido por esta reacción, lo único que puedo hacer es rodear a la tímida estego con los brazos, bastante torpemente."
 
 # ba_chp3:1105
 translate es badAppleChapter3_b42f14e9:
@@ -2262,7 +2262,7 @@ translate es badAppleChapter3_eb549bb2:
 # ba_chp3:1117
 translate es badAppleChapter3_4152f243:
 
-    "Una parte de mí está sorprendida de que Stella quiera pasar el rato con un esquizo raro como yo, y no entiende por qué me abrazó así."
+    "En parte me sorprende que Stella quiera pasar el rato con un esquizo raro como yo, o que me haya abrazado así."
 
 # ba_chp3:1118
 translate es badAppleChapter3_d6a78139:
@@ -2377,7 +2377,7 @@ translate es badAppleChapter3_e2b820d7:
 # ba_chp3:1168
 translate es badAppleChapter3_35e8bdf1:
 
-    "...Sí, definitivamente es él."
+    "...Sí, no hay duda, es él."
 
 # ba_chp3:1169
 translate es badAppleChapter3_3822a474:
@@ -2527,7 +2527,7 @@ translate es badAppleChapter3_503e869f:
 # ba_chp3:1237
 translate es badAppleChapter3_f00049ac:
 
-    "Mis palabras claramente toman a Moe por sorpresa; solo me mira con los ojos muy abiertos y parpadea un par de veces antes de hablar."
+    "Está claro que mis palabras toman a Moe por sorpresa: se me queda mirando con los ojos muy abiertos y parpadea un par de veces antes de hablar."
 
 # ba_chp3:1239
 translate es badAppleChapter3_e95a751d:
@@ -2542,7 +2542,7 @@ translate es badAppleChapter3_7a52f455:
 # ba_chp3:1242
 translate es badAppleChapter3_6b29a8da:
 
-    "Moe mira el techo, pensativo, mientras suspira, y un par de segundos después baja la vista hacia mí."
+    "Moe suspira y mira el techo, pensativo; un par de segundos después, baja la vista hacia mí."
 
 # ba_chp3:1245
 translate es badAppleChapter3_a07cc8d1:
@@ -2592,12 +2592,12 @@ translate es badAppleChapter3_af31322e:
 # ba_chp3:1262
 translate es badAppleChapter3_e1ede35b:
 
-    "El tiranosaurio empieza a divagar con su típico acento de la Gran Manzana, pero mi mente deja de prestarle atención."
+    "El tiranosaurio empieza a divagar con su típico acento de la Gran Manzana, pero dejo de prestarle atención."
 
 # ba_chp3:1263
 translate es badAppleChapter3_5ae46702:
 
-    "En cambio, me llena una incredulidad absoluta."
+    "Lo único que siento es una incredulidad absoluta."
 
 # ba_chp3:1264
 translate es badAppleChapter3_98c28887:
@@ -2667,7 +2667,7 @@ translate es badAppleChapter3_3ca0a3c4:
 # ba_chp3:1289
 translate es badAppleChapter3_120ba420:
 
-    "‘No seas tonta, Trish. Compórtate como la adulta. ¡Deja de ladrar!’"
+    "‘No seas tonta, Trish. Sé la más madura. ¡Deja de ladrar!’"
 
 # ba_chp3:1290
 translate es badAppleChapter3_55a78d92:
@@ -2912,12 +2912,12 @@ translate es badAppleChapter3_067ecef2:
 # ba_chp3:1373
 translate es badAppleChapter3_3a19988d:
 
-    "Me encuentro en el callejón detrás de lo de Moe, con bolsas de basura tiradas por todos lados y ratas hurgando entre los restos en busca de sobras."
+    "Estoy en el callejón detrás de lo de Moe, con bolsas de basura tiradas por todos lados y ratas hurgando entre los restos en busca de sobras."
 
 # ba_chp3:1374
 translate es badAppleChapter3_1199d524:
 
-    "Si este vejestorio puede pagarme por hacerle trabajos, ¿por qué comprar un contenedor de basura está descartado?"
+    "Si este vejestorio puede pagarme por hacerle trabajos, ¿por qué no se compra un contenedor de basura?"
 
 # ba_chp3:1375
 translate es badAppleChapter3_ce6b0bae:
@@ -2977,7 +2977,7 @@ translate es badAppleChapter3_443a8b2d:
 # ba_chp3:1396
 translate es badAppleChapter3_1a29a7c2:
 
-    "Siempre fue una puta perdedora en ese entonces, así que no me sorprende verlos juntos."
+    "Ya en ese entonces era una puta perdedora, así que no me sorprende verlos juntos."
 
 # ba_chp3:1397
 translate es badAppleChapter3_7e47d446:
@@ -2987,7 +2987,7 @@ translate es badAppleChapter3_7e47d446:
 # ba_chp3:1398
 translate es badAppleChapter3_c3e7f9b4:
 
-    "O sea, si no lo aguantas, ¿para qué te comportas como una rarita en primer lugar?"
+    "O sea, si no lo aguantas, ¿entonces para qué te comportas como una rarita?"
 
 # ba_chp3:1403
 translate es badAppleChapter3_d9aff356:
@@ -3037,7 +3037,7 @@ translate es badAppleChapter3_c2b12b30:
 # ba_chp3:1416
 translate es badAppleChapter3_1a4c7e6e:
 
-    "Pero los dos parecen cercanos... y supongo que también son cercanos a Rosa, porque ella estaba con los dos cuando me detuvo. Maldita perra..."
+    "Pero esos dos parecen muy unidos... y supongo que también lo son con Rosa, porque ella estaba con los dos cuando me detuvo. Maldita perra..."
 
 # ba_chp3:1417
 translate es badAppleChapter3_84bd8d65:
@@ -3077,7 +3077,7 @@ translate es badAppleChapter3_85790187:
 # ba_chp3:1434
 translate es badAppleChapter3_e78aa170:
 
-    "Comida de verdad, para variar, y no lo que pasa por comida en la sección de congelados de la tienda de todo a un dólar."
+    "Comida de verdad, para variar, y no lo que se hace pasar por comida en la sección de congelados de la tienda de todo a un dólar."
 
 # ba_chp3:1435
 translate es badAppleChapter3_4dabf209:
@@ -3097,12 +3097,12 @@ translate es badAppleChapter3_6e0aaf34:
 # ba_chp3:1438
 translate es badAppleChapter3_cc2dcc4e:
 
-    Ro "{i}{color=#d1d1d1}¡Te fuiste de la mesa como en trance, sin decir nada, y ni hablar de cuánto tardaste! ¡Te podría haber pasado algo otra vez!{/i}{/color}"
+    Ro "{i}{color=#d1d1d1}¡Te fuiste de la mesa como en trance, sin decir nada, y encima tardaste muchísimo! ¡Te podría haber pasado algo otra vez!{/i}{/color}"
 
 # ba_chp3:1439
 translate es badAppleChapter3_5f5a05a6:
 
-    "Para ser sincero, no estoy muy orgulloso de lo que pasó, y no me imagino que a nadie le dé tranquilidad ver a su amigo lisiado ir a trompicones al baño mientras murmura solo como un esquizo."
+    "Para ser sincero, no estoy muy orgulloso de lo que pasó, y dudo que a alguien le dé tranquilidad ver a su amigo lisiado ir a trompicones al baño mientras murmura solo como un esquizo."
 
 # ba_chp3:1440
 translate es badAppleChapter3_9aabf771:
@@ -3122,7 +3122,7 @@ translate es badAppleChapter3_0da8ff66:
 # ba_chp3:1455
 translate es badAppleChapter3_f7eec28f:
 
-    "Me encuentro parado en el ascensor, con Rosa y Stella esperándome afuera de la puerta."
+    "Estoy parado en el ascensor, con Rosa y Stella esperándome afuera de la puerta."
 
 # ba_chp3:1457
 translate es badAppleChapter3_e0fd25c8:
@@ -3152,7 +3152,7 @@ translate es badAppleChapter3_1a55efb4:
 # ba_chp3:1471
 translate es badAppleChapter3_4062c87f:
 
-    St "O-oye, Rosa, ¿estaría bien si me quedo un momento a solas con Anon?"
+    St "O-oye, Rosa, ¿te importa si me quedo un momento a solas con Anon?"
 
 # ba_chp3:1473
 translate es badAppleChapter3_107c80d8:
@@ -3192,7 +3192,7 @@ translate es badAppleChapter3_32953b72:
 # ba_chp3:1486
 translate es badAppleChapter3_881b354d:
 
-    "Stella se lleva una mano bajo la barbilla (¿o bajo el pico?), pensativa, con los engranajes girando en su cabeza."
+    "Stella se lleva una mano bajo la barbilla (¿o bajo el pico?), pensativa; se le nota que le está dando vueltas."
 
 # ba_chp3:1488
 translate es badAppleChapter3_125b7cb3:
@@ -3232,7 +3232,7 @@ translate es badAppleChapter3_52a9e4c9:
 # ba_chp3:1497
 translate es badAppleChapter3_e214d31d:
 
-    "¿Me estaba diciendo el nombre del lugar o un chiste de papá?"
+    "¿Me estaba diciendo el nombre del lugar o un chiste malo?"
 
 # ba_chp3:1498
 translate es badAppleChapter3_fdf57452:
@@ -3262,7 +3262,7 @@ translate es badAppleChapter3_1e7a1663:
 # ba_chp3:1505
 translate es badAppleChapter3_b54aa846:
 
-    St "¡Pero bueno, ya debo de haber hecho esperar a Rosa demasiado!"
+    St "¡Pero bueno, ya debo de haber hecho esperar demasiado a Rosa!"
 
 # ba_chp3:1506
 translate es badAppleChapter3_664af06e:
@@ -3292,7 +3292,7 @@ translate es badAppleChapter3_5dcfcf7d:
 # ba_chp3:1518
 translate es badAppleChapter3_98779e32:
 
-    "Le respondo con un gesto de la mano y una sonrisa mientras la puerta se cierra y nos separa, dejándome solo en los pasillos de mi edificio ruinoso."
+    "Me despido con la mano y una sonrisa mientras la puerta se cierra entre nosotros, y me quedo solo en los pasillos de mi edificio ruinoso."
 
 # ba_chp3:1520
 translate es badAppleChapter3_f86e9193:
@@ -3312,12 +3312,12 @@ translate es badAppleChapter3_7e247387:
 # ba_chp3:1524
 translate es badAppleChapter3_bbb2505e:
 
-    "Mi mente no se enfoca en nada más que en lo que acabo de aceptar."
+    "No puedo pensar en otra cosa que no sea lo que acabo de aceptar."
 
 # ba_chp3:1525
 translate es badAppleChapter3_b680d55a:
 
-    "Una gran parte de mí está nerviosa, porque la última vez que pasé el rato a solas con alguien fue..."
+    "Estoy bastante nervioso, porque la última vez que pasé el rato a solas con alguien fue..."
 
 # ba_chp3:1527
 translate es badAppleChapter3_c6ea8c92:
@@ -3347,7 +3347,7 @@ translate es badAppleChapter3_cbf3601c:
 # ba_chp3:1537
 translate es badAppleChapter3_775df333:
 
-    "Mi mano mueve la pieza color bronce mientras encaja en el mecanismo de la puerta."
+    "Muevo la pieza color bronce, que encaja en el mecanismo de la puerta."
 
 # ba_chp3:1538
 translate es badAppleChapter3_93f66e64:
@@ -3362,12 +3362,12 @@ translate es badAppleChapter3_7072f3b4_1:
 # ba_chp3:1540
 translate es badAppleChapter3_83b2ed63:
 
-    "Giro la llave, que responde con un chasquido rítmico, y abro la puerta para encontrarme con la vista de mi cuarto de mierda."
+    "Giro la llave, que responde con un chasquido rítmico, abro la puerta y ahí está mi cuarto de mierda."
 
 # ba_chp3:1542
 translate es badAppleChapter3_947395cf:
 
-    ghostFang "{i}Eso sería demasiado honor para ti...{/i}"
+    ghostFang "{i}Eso sería demasiado bueno para ti...{/i}"
 
 # ba_chp3:1543
 translate es badAppleChapter3_f97fd8c3:
@@ -3377,7 +3377,7 @@ translate es badAppleChapter3_f97fd8c3:
 # ba_chp3:1550
 translate es badAppleChapter3_c258c9a1:
 
-    "Entro a mi apartamento, cierro la puerta con seguro enseguida y me quito los zapatos a patadas mientras voy cojeando a la cama casi por instinto, guiado por el cansancio que crece y por haber comido tanta pizza como para entrar en coma diabético."
+    "Entro a mi apartamento, cierro con seguro enseguida y me quito los zapatos a patadas. Voy cojeando a la cama casi por instinto, guiado por un cansancio cada vez mayor y por haber comido tanta pizza como para entrar en coma diabético."
 
 # ba_chp3:1552
 translate es badAppleChapter3_58ef4eb0:
@@ -3387,7 +3387,7 @@ translate es badAppleChapter3_58ef4eb0:
 # ba_chp3:1561
 translate es badAppleChapter3_e6df3755:
 
-    "Dejo las muletas mientras intento mantener el equilibrio en un pie, me dejo caer en la cama y empiezo a descansar los ojos."
+    "Dejo las muletas mientras intento mantener el equilibrio en un pie, me tiro en la cama y cierro los ojos un rato."
 
 # ba_chp3:1562
 translate es badAppleChapter3_ed244df7:
@@ -3397,17 +3397,17 @@ translate es badAppleChapter3_ed244df7:
 # ba_chp3:1571
 translate es badAppleChapter3_374f83ef:
 
-    "En minutos, siento que me voy quedando dormido, junto con el torbellino de emociones que me atormenta la mente."
+    "En pocos minutos siento que me voy quedando dormido, con el torbellino de emociones que todavía me atormenta la mente."
 
 # ba_chp3:1572
 translate es badAppleChapter3_b97349ad:
 
-    "El miedo de siempre por mi situación económica, la preocupación de cuánto tiempo más podré quedarme en este lugar dependiendo de las limosnas del gobierno."
+    "El miedo de siempre por mi situación económica: cuánto tiempo más podré quedarme en este lugar viviendo de las limosnas del gobierno."
 
 # ba_chp3:1574
 translate es badAppleChapter3_977e04f7:
 
-    "Y, por supuesto, la culpa que todavía me persigue a cada momento que paso despierto por cómo manejé las cosas con Fang..."
+    "Y, por supuesto, la culpa que todavía me persigue en cada momento que paso despierto, por cómo manejé las cosas con Fang..."
 
 # ba_chp3:1575
 translate es badAppleChapter3_abb6e053:
@@ -3457,7 +3457,7 @@ translate es badAppleChapter3_240cac75:
 # ba_chp3:1591
 translate es badAppleChapter3_a81c8b1f:
 
-    "Me incorporo de golpe en la cama, asustado por el golpe repentino que me despertó."
+    "Me incorporo de golpe en la cama, asustado por el golpeteo repentino que me despertó."
 
 # ba_chp3:1592
 translate es badAppleChapter3_587b53ad:
@@ -3467,7 +3467,7 @@ translate es badAppleChapter3_587b53ad:
 # ba_chp3:1593
 translate es badAppleChapter3_8bd529a2:
 
-    ghostFang "¿De verdad significé algo para ti, Anon?"
+    ghostFang "¿De verdad signifiqué algo para ti, Anon?"
 
 # ba_chp3:1595
 translate es badAppleChapter3_697173be:
@@ -3522,7 +3522,7 @@ translate es badAppleChapter3_11777c79:
 # ba_chp3:1613
 translate es badAppleChapter3_1a1c52a1:
 
-    "Los ojos de Fang brillan de rabia en respuesta a mi disculpa."
+    "Ante mi disculpa, a Fang le brillan los ojos de rabia."
 
 # ba_chp3:1616
 translate es badAppleChapter3_99f6913c:
@@ -3712,7 +3712,7 @@ translate es badAppleChapter3_2fc6c5c0:
 # ba_chp3:1701
 translate es badAppleChapter3_72512506:
 
-    "Sus burlas me arrasan la mente como una tormenta, rompen cualquier pensamiento y emoción estable dentro de mí hasta que noto..."
+    "Sus burlas me arrasan la mente como una tormenta y rompen cualquier pensamiento o emoción estable, hasta que noto..."
 
 # ba_chp3:1704
 translate es badAppleChapter3_15a3f3cd:
@@ -3772,7 +3772,7 @@ translate es badAppleChapter3_59fb9486:
 # ba_chp3:1716
 translate es badAppleChapter3_b6e4dd49:
 
-    "A medida que la risa de mi exnovia se vuelve más frenética, su aspecto se vuelve más destrozado."
+    "Cuanto más frenética se vuelve la risa de mi exnovia, más destrozada se ve."
 
 # ba_chp3:1717
 translate es badAppleChapter3_dc5328fd:
@@ -3787,12 +3787,12 @@ translate es badAppleChapter3_29a72a9e:
 # ba_chp3:1722
 translate es badAppleChapter3_3a582229:
 
-    "Ver algo tan grotesco me hace hiperventilar frenéticamente mientras veo a mis amigos convertirse a mi alrededor en cadáveres, títeres de mi propia histeria."
+    "Ante algo tan grotesco, hiperventilo sin control mientras veo a mis amigos convertirse a mi alrededor en cadáveres, títeres de mi propia histeria."
 
 # ba_chp3:1723
 translate es badAppleChapter3_c7781919:
 
-    "Cada impulso de mi cuerpo me dice que me esconda, pero no lo merezco. Yo les hice esto. Tienen todo el derecho a castigarme."
+    "Todo mi cuerpo me pide que me esconda, pero no me lo merezco. Yo les hice esto. Tienen todo el derecho a castigarme."
 
 # ba_chp3:1724
 translate es badAppleChapter3_7dddb9f3:
@@ -3807,7 +3807,7 @@ translate es badAppleChapter3_71769fa0:
 # ba_chp3:1726
 translate es badAppleChapter3_ad5c7d07:
 
-    ghostFang "¡¡ESO SERÍA DEMASIADO HONOR PARA TI!!"
+    ghostFang "¡¡ESO SERÍA DEMASIADO BUENO PARA TI!!"
 
 # ba_chp3:1727
 translate es badAppleChapter3_d7ce6259:
@@ -3842,12 +3842,12 @@ translate es badAppleChapter3_4df06f81:
 # ba_chp3:1736
 translate es badAppleChapter3_19c0b7b2:
 
-    "Empiezo a temblar de horror al recordar lo que acabo de presenciar hace un momento."
+    "Empiezo a temblar de horror al recordar lo que acabo de presenciar."
 
 # ba_chp3:1737
 translate es badAppleChapter3_cb72d077:
 
-    "Mi horror enseguida burbujea hasta volverse rabia, pero no contra mi situación ni contra los espectros que atormentan mis sueños..."
+    "El horror enseguida se convierte en rabia, pero no contra mi situación ni contra los espectros que atormentan mis sueños..."
 
 # ba_chp3:1738
 translate es badAppleChapter3_9f960ee7:
@@ -3862,7 +3862,7 @@ translate es badAppleChapter3_8815f749:
 # ba_chp3:1740
 translate es badAppleChapter3_e067a63e:
 
-    "Empiezo a caer de nuevo en la cama mientras jadeo con una furia incontrolable..."
+    "Me dejo caer de nuevo en la cama, jadeando con una furia incontrolable..."
 
 # ba_chp3:1741
 translate es badAppleChapter3_eb1bc878:
